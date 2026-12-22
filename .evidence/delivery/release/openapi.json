@@ -1,6 +1,33 @@
 {
   "components": {
     "examples": {
+      "route_read_agreement_website-redesign_journey_redesign_story_redesign-deposit_sign_2": {
+        "description": "模拟演练中，12月3日9时，询价客户接受《改版报价与排期单》，作为委托客户与设计方签署《官网改版合同》，约定首页和产品页设计及源文件总价20,000元，12月11日18时前交稿。客户先付一半定金，设计方再开工，最多免费大改两轮，客户确认定稿并结清尾款后交源文件。客户中途取消，定金不退，设计方延期交稿则按天扣尾款。",
+        "summary": "journey.redesign/story.redesign-deposit#sign",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/website-redesigns/{contractId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "draft_due_at": "2026-12-11T18:00:00+08:00",
+          "id": "redesign-sign",
+          "price_fen": 2000000,
+          "scope": "官网首页和产品页改版设计，交付可编辑源文件",
+          "signed_at": "2026-12-03T09:00:00+08:00"
+        }
+      },
       "route_read_agreement_website-redesign_story_redesign-deposit_sign_1": {
         "description": "模拟演练中，12月3日9时，询价客户接受《改版报价与排期单》，作为委托客户与设计方签署《官网改版合同》，约定首页和产品页设计及源文件总价20,000元，12月11日18时前交稿。客户先付一半定金，设计方再开工，最多免费大改两轮，客户确认定稿并结清尾款后交源文件。客户中途取消，定金不退，设计方延期交稿则按天扣尾款。",
         "summary": "story.redesign-deposit#sign",
@@ -28,6 +55,31 @@
           "signed_at": "2026-12-03T09:00:00+08:00"
         }
       },
+      "route_read_confirmation_balance_journey_redesign_story_redesign-balance_balance-received_2": {
+        "description": "委托客户按《尾款结算单》付清余款。设计方核对《尾款到账凭证》，12 月 13 日 12 时实收 1 万元。",
+        "summary": "journey.redesign/story.redesign-balance#balance-received",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/balance-confirmations/{balanceConfirmationId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "confirmed_at": "2026-12-13T12:00:00+08:00",
+          "id": "redesign-balance-received",
+          "received_fen": 1000000
+        }
+      },
       "route_read_confirmation_balance_story_redesign-balance_balance-received_1": {
         "description": "委托客户按《尾款结算单》付清余款。设计方核对《尾款到账凭证》，12 月 13 日 12 时实收 1 万元。",
         "summary": "story.redesign-balance#balance-received",
@@ -50,6 +102,31 @@
           },
           "confirmed_at": "2026-12-13T12:00:00+08:00",
           "id": "redesign-balance-received",
+          "received_fen": 1000000
+        }
+      },
+      "route_read_confirmation_deposit_journey_redesign_story_redesign-deposit_deposit-received_2": {
+        "description": "模拟演练中，委托客户按照《定金付款通知》向设计方支付定金，并提供《定金到账凭证》。12月3日11时，设计方核对入账记录，实收10,000元，定金已付清。",
+        "summary": "journey.redesign/story.redesign-deposit#deposit-received",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/deposit-confirmations/{depositConfirmationId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "confirmed_at": "2026-12-03T11:00:00+08:00",
+          "id": "redesign-deposit-received",
           "received_fen": 1000000
         }
       },
@@ -78,6 +155,31 @@
           "received_fen": 1000000
         }
       },
+      "route_read_confirmation_design-draft_journey_redesign_story_redesign-draft_draft-delivered_2": {
+        "description": "12 月 10 日，设计方按《设计稿交付要求》将首页和产品页的首稿交给委托客户。双方在《设计稿送审记录》中把这份稿件记为 V1。",
+        "summary": "journey.redesign/story.redesign-draft#draft-delivered",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/design-draft-confirmations/{designDraftConfirmationId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "confirmed_at": "2026-12-10T15:00:00+08:00",
+          "id": "redesign-draft-delivered",
+          "version": "V1"
+        }
+      },
       "route_read_confirmation_design-draft_story_redesign-draft_draft-delivered_1": {
         "description": "12 月 10 日，设计方按《设计稿交付要求》将首页和产品页的首稿交给委托客户。双方在《设计稿送审记录》中把这份稿件记为 V1。",
         "summary": "story.redesign-draft#draft-delivered",
@@ -103,6 +205,31 @@
           "version": "V1"
         }
       },
+      "route_read_confirmation_final-approval_journey_redesign_story_redesign-review_approved_2": {
+        "description": "委托客户核对《定稿确认请求》中的首页和产品页，确认 V3 可以定稿。12 月 12 日 17 时，客户向设计方出具《客户定稿确认单》。",
+        "summary": "journey.redesign/story.redesign-review#approved",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/final-approval-confirmations/{finalApprovalConfirmationId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "approved_version": "V3",
+          "confirmed_at": "2026-12-12T17:00:00+08:00",
+          "id": "redesign-approved"
+        }
+      },
       "route_read_confirmation_final-approval_story_redesign-review_approved_1": {
         "description": "委托客户核对《定稿确认请求》中的首页和产品页，确认 V3 可以定稿。12 月 12 日 17 时，客户向设计方出具《客户定稿确认单》。",
         "summary": "story.redesign-review#approved",
@@ -126,6 +253,56 @@
           "approved_version": "V3",
           "confirmed_at": "2026-12-12T17:00:00+08:00",
           "id": "redesign-approved"
+        }
+      },
+      "route_read_confirmation_major-revision_journey_redesign_story_redesign-review_first-revised_3": {
+        "description": "设计方按照第一轮《免费大改要求》调整首页，12 月 11 日 14 时提交 V2。委托客户收到这版《修订稿送审记录》。",
+        "summary": "journey.redesign/story.redesign-review#first-revised",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "confirmed_at": "2026-12-11T14:00:00+08:00",
+          "id": "redesign-first-revised",
+          "version": "V2"
+        }
+      },
+      "route_read_confirmation_major-revision_journey_redesign_story_redesign-review_second-revised_4": {
+        "description": "设计方根据第二轮《免费大改要求》补上规格对比区，向委托客户提交 V3。《修订稿送审记录》载明交付时间为 12 月 12 日 10 时。",
+        "summary": "journey.redesign/story.redesign-review#second-revised",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "confirmed_at": "2026-12-12T10:00:00+08:00",
+          "id": "redesign-second-revised",
+          "version": "V3"
         }
       },
       "route_read_confirmation_major-revision_story_redesign-review_first-revised_1": {
@@ -178,6 +355,31 @@
           "version": "V3"
         }
       },
+      "route_read_confirmation_source-file_journey_redesign_story_redesign-files_files-delivered_2": {
+        "description": "设计方按《源文件交付要求》交付可编辑的首页和产品页设计文件。双方核对《源文件交付记录》，清单包含首页和产品页的 V3 文件各一份。",
+        "summary": "journey.redesign/story.redesign-files#files-delivered",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/source-file-confirmations/{sourceFileConfirmationId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "confirmed_at": "2026-12-14T09:00:00+08:00",
+          "file_manifest": "首页-V3.fig、产品页-V3.fig",
+          "id": "redesign-files-delivered"
+        }
+      },
       "route_read_confirmation_source-file_story_redesign-files_files-delivered_1": {
         "description": "设计方按《源文件交付要求》交付可编辑的首页和产品页设计文件。双方核对《源文件交付记录》，清单包含首页和产品页的 V3 文件各一份。",
         "summary": "story.redesign-files#files-delivered",
@@ -201,6 +403,34 @@
           "confirmed_at": "2026-12-14T09:00:00+08:00",
           "file_manifest": "首页-V3.fig、产品页-V3.fig",
           "id": "redesign-files-delivered"
+        }
+      },
+      "route_read_proposal_redesign-quote_journey_redesign_story_redesign-quote_quote_2": {
+        "description": "模拟演练中，12月2日10时，报价设计方依据《官网改版需求单》向询价客户发出《改版报价与排期单》。两个页面合计报价20,000元，拟于12月11日18时前交稿，本次报价有效56小时，截止到12月4日18时。",
+        "summary": "journey.redesign/story.redesign-quote#quote",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/redesign-quotes/{redesignQuoteId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "expired_at": "2026-12-04T10:00:00Z",
+          "id": "redesign-quote",
+          "planned_delivery_at": "2026-12-11T18:00:00+08:00",
+          "quoted_fen": 2000000,
+          "started_at": "2026-12-02T10:00:00+08:00",
+          "valid_for": "56h"
         }
       },
       "route_read_proposal_redesign-quote_story_redesign-quote_quote_1": {
@@ -231,6 +461,34 @@
           "valid_for": "56h"
         }
       },
+      "route_read_request_balance_journey_redesign_story_redesign-balance_balance-request_2": {
+        "description": "设计方收到《客户定稿确认单》后核对《定金到账凭证》，合同总价 2 万元，已收定金 1 万元。本次首稿按期交付，延期扣减为零，设计方发出《尾款结算单》，请客户在 48 小时内支付余下的 1 万元。",
+        "summary": "journey.redesign/story.redesign-balance#balance-request",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/balance-requests/{balanceRequestId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "balance_due_fen": 1000000,
+          "deduction_fen": 0,
+          "expired_at": "2026-12-15T01:00:00Z",
+          "id": "redesign-balance-request",
+          "payment_window": "48h",
+          "started_at": "2026-12-13T09:00:00+08:00"
+        }
+      },
       "route_read_request_balance_story_redesign-balance_balance-request_1": {
         "description": "设计方收到《客户定稿确认单》后核对《定金到账凭证》，合同总价 2 万元，已收定金 1 万元。本次首稿按期交付，延期扣减为零，设计方发出《尾款结算单》，请客户在 48 小时内支付余下的 1 万元。",
         "summary": "story.redesign-balance#balance-request",
@@ -257,6 +515,33 @@
           "id": "redesign-balance-request",
           "payment_window": "48h",
           "started_at": "2026-12-13T09:00:00+08:00"
+        }
+      },
+      "route_read_request_deposit_journey_redesign_story_redesign-deposit_deposit-request_2": {
+        "description": "模拟演练中，12月3日9时30分，设计方依据《官网改版合同》向委托客户发出《定金付款通知》。定金为总价的一半，即10,000元，本次通知给出32小时30分钟的付款时间，截止到12月4日18时。",
+        "summary": "journey.redesign/story.redesign-deposit#deposit-request",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/deposit-requests/{depositRequestId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "deposit_due_fen": 1000000,
+          "expired_at": "2026-12-04T10:00:00Z",
+          "id": "redesign-deposit-request",
+          "payment_window": "32h30m",
+          "started_at": "2026-12-03T09:30:00+08:00"
         }
       },
       "route_read_request_deposit_story_redesign-deposit_deposit-request_1": {
@@ -286,6 +571,31 @@
           "started_at": "2026-12-03T09:30:00+08:00"
         }
       },
+      "route_read_request_design-draft_journey_redesign_story_redesign-draft_draft-request_2": {
+        "description": "模拟演练中，委托客户凭《定金到账凭证》向设计方发出《设计稿交付要求》。按《官网改版合同》，首页和产品页的首稿最晚应在 12 月 11 日 18 时送审。",
+        "summary": "journey.redesign/story.redesign-draft#draft-request",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/design-draft-requests/{designDraftRequestId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "expired_at": "2026-12-11T10:00:00Z",
+          "id": "redesign-draft-request",
+          "started_at": "2026-12-03T11:30:00+08:00"
+        }
+      },
       "route_read_request_design-draft_story_redesign-draft_draft-request_1": {
         "description": "模拟演练中，委托客户凭《定金到账凭证》向设计方发出《设计稿交付要求》。按《官网改版合同》，首页和产品页的首稿最晚应在 12 月 11 日 18 时送审。",
         "summary": "story.redesign-draft#draft-request",
@@ -309,6 +619,33 @@
           "expired_at": "2026-12-11T10:00:00Z",
           "id": "redesign-draft-request",
           "started_at": "2026-12-03T11:30:00+08:00"
+        }
+      },
+      "route_read_request_final-approval_journey_redesign_story_redesign-review_approval-request_2": {
+        "description": "设计方依据《修订稿送审记录》向委托客户发出《定稿确认请求》。这次送审的是 V3，请客户在 48 小时内明确答复。",
+        "summary": "journey.redesign/story.redesign-review#approval-request",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/final-approval-requests/{finalApprovalRequestId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "expired_at": "2026-12-14T02:30:00Z",
+          "id": "redesign-approval-request",
+          "review_window": "48h",
+          "started_at": "2026-12-12T10:30:00+08:00",
+          "submitted_version": "V3"
         }
       },
       "route_read_request_final-approval_story_redesign-review_approval-request_1": {
@@ -336,6 +673,62 @@
           "review_window": "48h",
           "started_at": "2026-12-12T10:30:00+08:00",
           "submitted_version": "V3"
+        }
+      },
+      "route_read_request_major-revision_journey_redesign_story_redesign-review_first-revision_3": {
+        "description": "委托客户审阅《设计稿送审记录》中的 V1，要求把首页的产品入口放在更醒目的位置。双方约定第一轮免费大改在 24 小时内完成。",
+        "summary": "journey.redesign/story.redesign-review#first-revision",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/major-revision-requests/{majorRevisionRequestId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "expired_at": "2026-12-11T08:00:00Z",
+          "feedback": "突出首页的产品入口",
+          "id": "redesign-first-revision",
+          "revision_round": 1,
+          "revision_window": "24h",
+          "started_at": "2026-12-10T16:00:00+08:00"
+        }
+      },
+      "route_read_request_major-revision_journey_redesign_story_redesign-review_second-revision_4": {
+        "description": "委托客户核对 V2 的《修订稿送审记录》，提出在产品页增加规格对比区。双方约定第二轮免费大改也在 24 小时内完成。",
+        "summary": "journey.redesign/story.redesign-review#second-revision",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/major-revision-requests/{majorRevisionRequestId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "expired_at": "2026-12-12T07:00:00Z",
+          "feedback": "在产品页增加规格对比区",
+          "id": "redesign-second-revision",
+          "revision_round": 2,
+          "revision_window": "24h",
+          "started_at": "2026-12-11T15:00:00+08:00"
         }
       },
       "route_read_request_major-revision_story_redesign-review_first-revision_1": {
@@ -394,6 +787,32 @@
           "started_at": "2026-12-11T15:00:00+08:00"
         }
       },
+      "route_read_request_source-file_journey_redesign_story_redesign-files_files-request_2": {
+        "description": "委托客户凭《尾款到账凭证》向设计方发出《源文件交付要求》。双方约定在 24 小时内交付 V3 的首页和产品页源文件。",
+        "summary": "journey.redesign/story.redesign-files#files-request",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/source-file-requests/{sourceFileRequestId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "expired_at": "2026-12-14T05:00:00Z",
+          "handover_window": "24h",
+          "id": "redesign-files-request",
+          "started_at": "2026-12-13T13:00:00+08:00"
+        }
+      },
       "route_read_request_source-file_story_redesign-files_files-request_1": {
         "description": "委托客户凭《尾款到账凭证》向设计方发出《源文件交付要求》。双方约定在 24 小时内交付 V3 的首页和产品页源文件。",
         "summary": "story.redesign-files#files-request",
@@ -418,6 +837,33 @@
           "handover_window": "24h",
           "id": "redesign-files-request",
           "started_at": "2026-12-13T13:00:00+08:00"
+        }
+      },
+      "route_read_rfp_redesign-brief_journey_redesign_story_redesign-quote_brief_2": {
+        "description": "模拟演练中，12月1日9时，询价客户向报价设计方提交《官网改版需求单》，希望重新设计官网首页和产品页，取得可编辑源文件。客户希望33小时内收到报价和排期，最晚到12月2日18时。",
+        "summary": "journey.redesign/story.redesign-quote#brief",
+        "value": {
+          "_links": {
+            "curies": [
+              {
+                "href": "https://evidence.local/rels/{rel}",
+                "name": "ev",
+                "templated": true
+              }
+            ],
+            "self": {
+              "href": "/redesign-briefs/{briefId}",
+              "templated": true
+            },
+            "start": {
+              "href": "/"
+            }
+          },
+          "expired_at": "2026-12-02T10:00:00Z",
+          "id": "redesign-brief",
+          "reply_window": "33h",
+          "scope": "官网首页和产品页改版设计，交付可编辑源文件",
+          "started_at": "2026-12-01T09:00:00+08:00"
         }
       },
       "route_read_rfp_redesign-brief_story_redesign-quote_brief_1": {
@@ -860,6 +1306,29 @@
             "price_fen": 2000000,
             "scope": "官网首页和产品页改版设计，交付可编辑源文件",
             "signed_at": "2026-12-03T09:00:00+08:00"
+          },
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/website-redesigns/{contractId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "draft_due_at": "2026-12-11T18:00:00+08:00",
+            "id": "redesign-sign",
+            "price_fen": 2000000,
+            "scope": "官网首页和产品页改版设计，交付可编辑源文件",
+            "signed_at": "2026-12-03T09:00:00+08:00"
           }
         ],
         "properties": {
@@ -1103,6 +1572,27 @@
         "additionalProperties": false,
         "description": "读取资源详情",
         "examples": [
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/balance-confirmations/{balanceConfirmationId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "confirmed_at": "2026-12-13T12:00:00+08:00",
+            "id": "redesign-balance-received",
+            "received_fen": 1000000
+          },
           {
             "_links": {
               "curies": [
@@ -1373,6 +1863,27 @@
             "confirmed_at": "2026-12-03T11:00:00+08:00",
             "id": "redesign-deposit-received",
             "received_fen": 1000000
+          },
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/deposit-confirmations/{depositConfirmationId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "confirmed_at": "2026-12-03T11:00:00+08:00",
+            "id": "redesign-deposit-received",
+            "received_fen": 1000000
           }
         ],
         "properties": {
@@ -1623,6 +2134,27 @@
             "confirmed_at": "2026-12-10T15:00:00+08:00",
             "id": "redesign-draft-delivered",
             "version": "V1"
+          },
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/design-draft-confirmations/{designDraftConfirmationId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "confirmed_at": "2026-12-10T15:00:00+08:00",
+            "id": "redesign-draft-delivered",
+            "version": "V1"
           }
         ],
         "properties": {
@@ -1853,6 +2385,27 @@
         "additionalProperties": false,
         "description": "读取资源详情",
         "examples": [
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/final-approval-confirmations/{finalApprovalConfirmationId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "approved_version": "V3",
+            "confirmed_at": "2026-12-12T17:00:00+08:00",
+            "id": "redesign-approved"
+          },
           {
             "_links": {
               "curies": [
@@ -2144,6 +2697,48 @@
             "confirmed_at": "2026-12-12T10:00:00+08:00",
             "id": "redesign-second-revised",
             "version": "V3"
+          },
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "confirmed_at": "2026-12-11T14:00:00+08:00",
+            "id": "redesign-first-revised",
+            "version": "V2"
+          },
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "confirmed_at": "2026-12-12T10:00:00+08:00",
+            "id": "redesign-second-revised",
+            "version": "V3"
           }
         ],
         "properties": {
@@ -2394,6 +2989,27 @@
             "confirmed_at": "2026-12-14T09:00:00+08:00",
             "file_manifest": "首页-V3.fig、产品页-V3.fig",
             "id": "redesign-files-delivered"
+          },
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/source-file-confirmations/{sourceFileConfirmationId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "confirmed_at": "2026-12-14T09:00:00+08:00",
+            "file_manifest": "首页-V3.fig、产品页-V3.fig",
+            "id": "redesign-files-delivered"
           }
         ],
         "properties": {
@@ -2624,6 +3240,30 @@
         "additionalProperties": false,
         "description": "读取资源详情",
         "examples": [
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/redesign-quotes/{redesignQuoteId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "expired_at": "2026-12-04T10:00:00Z",
+            "id": "redesign-quote",
+            "planned_delivery_at": "2026-12-11T18:00:00+08:00",
+            "quoted_fen": 2000000,
+            "started_at": "2026-12-02T10:00:00+08:00",
+            "valid_for": "56h"
+          },
           {
             "_links": {
               "curies": [
@@ -2905,6 +3545,30 @@
         "additionalProperties": false,
         "description": "读取资源详情",
         "examples": [
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/balance-requests/{balanceRequestId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "balance_due_fen": 1000000,
+            "deduction_fen": 0,
+            "expired_at": "2026-12-15T01:00:00Z",
+            "id": "redesign-balance-request",
+            "payment_window": "48h",
+            "started_at": "2026-12-13T09:00:00+08:00"
+          },
           {
             "_links": {
               "curies": [
@@ -3230,6 +3894,29 @@
             "id": "redesign-deposit-request",
             "payment_window": "32h30m",
             "started_at": "2026-12-03T09:30:00+08:00"
+          },
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/deposit-requests/{depositRequestId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "deposit_due_fen": 1000000,
+            "expired_at": "2026-12-04T10:00:00Z",
+            "id": "redesign-deposit-request",
+            "payment_window": "32h30m",
+            "started_at": "2026-12-03T09:30:00+08:00"
           }
         ],
         "properties": {
@@ -3504,6 +4191,27 @@
         "additionalProperties": false,
         "description": "读取资源详情",
         "examples": [
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/design-draft-requests/{designDraftRequestId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "expired_at": "2026-12-11T10:00:00Z",
+            "id": "redesign-draft-request",
+            "started_at": "2026-12-03T11:30:00+08:00"
+          },
           {
             "_links": {
               "curies": [
@@ -3807,6 +4515,29 @@
             "review_window": "48h",
             "started_at": "2026-12-12T10:30:00+08:00",
             "submitted_version": "V3"
+          },
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/final-approval-requests/{finalApprovalRequestId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "expired_at": "2026-12-14T02:30:00Z",
+            "id": "redesign-approval-request",
+            "review_window": "48h",
+            "started_at": "2026-12-12T10:30:00+08:00",
+            "submitted_version": "V3"
           }
         ],
         "properties": {
@@ -4080,6 +4811,54 @@
         "additionalProperties": false,
         "description": "读取资源详情",
         "examples": [
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/major-revision-requests/{majorRevisionRequestId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "expired_at": "2026-12-11T08:00:00Z",
+            "feedback": "突出首页的产品入口",
+            "id": "redesign-first-revision",
+            "revision_round": 1,
+            "revision_window": "24h",
+            "started_at": "2026-12-10T16:00:00+08:00"
+          },
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/major-revision-requests/{majorRevisionRequestId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "expired_at": "2026-12-12T07:00:00Z",
+            "feedback": "在产品页增加规格对比区",
+            "id": "redesign-second-revision",
+            "revision_round": 2,
+            "revision_window": "24h",
+            "started_at": "2026-12-11T15:00:00+08:00"
+          },
           {
             "_links": {
               "curies": [
@@ -4429,6 +5208,28 @@
             "handover_window": "24h",
             "id": "redesign-files-request",
             "started_at": "2026-12-13T13:00:00+08:00"
+          },
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/source-file-requests/{sourceFileRequestId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "expired_at": "2026-12-14T05:00:00Z",
+            "handover_window": "24h",
+            "id": "redesign-files-request",
+            "started_at": "2026-12-13T13:00:00+08:00"
           }
         ],
         "properties": {
@@ -4696,6 +5497,29 @@
         "additionalProperties": false,
         "description": "读取资源详情",
         "examples": [
+          {
+            "_links": {
+              "curies": [
+                {
+                  "href": "https://evidence.local/rels/{rel}",
+                  "name": "ev",
+                  "templated": true
+                }
+              ],
+              "self": {
+                "href": "/redesign-briefs/{briefId}",
+                "templated": true
+              },
+              "start": {
+                "href": "/"
+              }
+            },
+            "expired_at": "2026-12-02T10:00:00Z",
+            "id": "redesign-brief",
+            "reply_window": "33h",
+            "scope": "官网首页和产品页改版设计，交付可编辑源文件",
+            "started_at": "2026-12-01T09:00:00+08:00"
+          },
           {
             "_links": {
               "curies": [
@@ -5132,6 +5956,46 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_confirmation_balance_journey_redesign_story_redesign-balance_balance-received_2": {
+                    "description": "委托客户按《尾款结算单》付清余款。设计方核对《尾款到账凭证》，12 月 13 日 12 时实收 1 万元。",
+                    "summary": "journey.redesign/story.redesign-balance#balance-received",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/balance-requests/{balanceRequestId}",
+                            "name": "request.balance",
+                            "templated": true
+                          }
+                        ],
+                        "ev:request-source-file": {
+                          "href": "/website-redesigns/{contractId}/source-files",
+                          "title": "发起源文件交付要求，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/balance-confirmations/{balanceConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "confirmed_at": "2026-12-13T12:00:00+08:00",
+                      "id": "redesign-balance-received",
+                      "received_fen": 1000000
+                    }
+                  },
                   "route_read_confirmation_balance_story_redesign-balance_balance-received_1": {
                     "description": "委托客户按《尾款结算单》付清余款。设计方核对《尾款到账凭证》，12 月 13 日 12 时实收 1 万元。",
                     "summary": "story.redesign-balance#balance-received",
@@ -5397,6 +6261,56 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_request_balance_journey_redesign_story_redesign-balance_balance-request_2": {
+                    "description": "设计方收到《客户定稿确认单》后核对《定金到账凭证》，合同总价 2 万元，已收定金 1 万元。本次首稿按期交付，延期扣减为零，设计方发出《尾款结算单》，请客户在 48 小时内支付余下的 1 万元。",
+                    "summary": "journey.redesign/story.redesign-balance#balance-request",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-balance": {
+                          "href": "/balance-requests/{balanceRequestId}/balances",
+                          "title": "登记尾款到账凭证"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/balance-requests/{balanceRequestId}/balances",
+                            "name": "confirmation.balance",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/balance-confirmations/{balanceConfirmationId}",
+                            "name": "confirmation.balance",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/balance-requests/{balanceRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "balance_due_fen": 1000000,
+                      "deduction_fen": 0,
+                      "expired_at": "2026-12-15T01:00:00Z",
+                      "id": "redesign-balance-request",
+                      "payment_window": "48h",
+                      "started_at": "2026-12-13T09:00:00+08:00"
+                    }
+                  },
                   "route_read_request_balance_story_redesign-balance_balance-request_1": {
                     "description": "设计方收到《客户定稿确认单》后核对《定金到账凭证》，合同总价 2 万元，已收定金 1 万元。本次首稿按期交付，延期扣减为零，设计方发出《尾款结算单》，请客户在 48 小时内支付余下的 1 万元。",
                     "summary": "story.redesign-balance#balance-request",
@@ -5624,6 +6538,67 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_list_confirmation_balance_journey_redesign_story_redesign-balance_balance-received_2": {
+                    "description": "委托客户按《尾款结算单》付清余款。设计方核对《尾款到账凭证》，12 月 13 日 12 时实收 1 万元。",
+                    "summary": "journey.redesign/story.redesign-balance#balance-received",
+                    "value": {
+                      "_embedded": {
+                        "ev:balances": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/balance-confirmations/{balanceConfirmationId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "confirmed_at": "2026-12-13T12:00:00+08:00",
+                            "id": "redesign-balance-received"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/balance-requests/{balanceRequestId}/balances?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/balance-requests/{balanceRequestId}/balances?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/balance-requests/{balanceRequestId}/balances{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/balance-requests/{balanceRequestId}/balances",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_list_confirmation_balance_story_redesign-balance_balance-received_1": {
                     "description": "委托客户按《尾款结算单》付清余款。设计方核对《尾款到账凭证》，12 月 13 日 12 时实收 1 万元。",
                     "summary": "story.redesign-balance#balance-received",
@@ -5859,6 +6834,13 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_confirm_confirmation_balance_journey_redesign_story_redesign-balance_balance-received_2": {
+                  "description": "委托客户按《尾款结算单》付清余款。设计方核对《尾款到账凭证》，12 月 13 日 12 时实收 1 万元。",
+                  "summary": "journey.redesign/story.redesign-balance#balance-received",
+                  "value": {
+                    "received_fen": 1000000
+                  }
+                },
                 "route_confirm_confirmation_balance_story_redesign-balance_balance-received_1": {
                   "description": "委托客户按《尾款结算单》付清余款。设计方核对《尾款到账凭证》，12 月 13 日 12 时实收 1 万元。",
                   "summary": "story.redesign-balance#balance-received",
@@ -5890,6 +6872,46 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_confirm_confirmation_balance_journey_redesign_story_redesign-balance_balance-received_2": {
+                    "description": "委托客户按《尾款结算单》付清余款。设计方核对《尾款到账凭证》，12 月 13 日 12 时实收 1 万元。",
+                    "summary": "journey.redesign/story.redesign-balance#balance-received",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/balance-requests/{balanceRequestId}",
+                            "name": "request.balance",
+                            "templated": true
+                          }
+                        ],
+                        "ev:request-source-file": {
+                          "href": "/website-redesigns/{contractId}/source-files",
+                          "title": "发起源文件交付要求，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/balance-confirmations/{balanceConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "confirmed_at": "2026-12-13T12:00:00+08:00",
+                      "id": "redesign-balance-received",
+                      "received_fen": 1000000
+                    }
+                  },
                   "route_confirm_confirmation_balance_story_redesign-balance_balance-received_1": {
                     "description": "委托客户按《尾款结算单》付清余款。设计方核对《尾款到账凭证》，12 月 13 日 12 时实收 1 万元。",
                     "summary": "story.redesign-balance#balance-received",
@@ -6153,6 +7175,50 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_confirmation_deposit_journey_redesign_story_redesign-deposit_deposit-received_2": {
+                    "description": "模拟演练中，委托客户按照《定金付款通知》向设计方支付定金，并提供《定金到账凭证》。12月3日11时，设计方核对入账记录，实收10,000元，定金已付清。",
+                    "summary": "journey.redesign/story.redesign-deposit#deposit-received",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/deposit-requests/{depositRequestId}",
+                            "name": "request.deposit",
+                            "templated": true
+                          }
+                        ],
+                        "ev:request-balance": {
+                          "href": "/website-redesigns/{contractId}/balances",
+                          "title": "发起尾款结算单，开启一个有截止时间的履约窗口"
+                        },
+                        "ev:request-design-draft": {
+                          "href": "/website-redesigns/{contractId}/design-drafts",
+                          "title": "发起设计稿交付要求，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/deposit-confirmations/{depositConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "confirmed_at": "2026-12-03T11:00:00+08:00",
+                      "id": "redesign-deposit-received",
+                      "received_fen": 1000000
+                    }
+                  },
                   "route_read_confirmation_deposit_story_redesign-deposit_deposit-received_1": {
                     "description": "模拟演练中，委托客户按照《定金付款通知》向设计方支付定金，并提供《定金到账凭证》。12月3日11时，设计方核对入账记录，实收10,000元，定金已付清。",
                     "summary": "story.redesign-deposit#deposit-received",
@@ -6422,6 +7488,55 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_request_deposit_journey_redesign_story_redesign-deposit_deposit-request_2": {
+                    "description": "模拟演练中，12月3日9时30分，设计方依据《官网改版合同》向委托客户发出《定金付款通知》。定金为总价的一半，即10,000元，本次通知给出32小时30分钟的付款时间，截止到12月4日18时。",
+                    "summary": "journey.redesign/story.redesign-deposit#deposit-request",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-deposit": {
+                          "href": "/deposit-requests/{depositRequestId}/deposits",
+                          "title": "登记定金到账凭证"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/deposit-requests/{depositRequestId}/deposits",
+                            "name": "confirmation.deposit",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/deposit-confirmations/{depositConfirmationId}",
+                            "name": "confirmation.deposit",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/deposit-requests/{depositRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "deposit_due_fen": 1000000,
+                      "expired_at": "2026-12-04T10:00:00Z",
+                      "id": "redesign-deposit-request",
+                      "payment_window": "32h30m",
+                      "started_at": "2026-12-03T09:30:00+08:00"
+                    }
+                  },
                   "route_read_request_deposit_story_redesign-deposit_deposit-request_1": {
                     "description": "模拟演练中，12月3日9时30分，设计方依据《官网改版合同》向委托客户发出《定金付款通知》。定金为总价的一半，即10,000元，本次通知给出32小时30分钟的付款时间，截止到12月4日18时。",
                     "summary": "story.redesign-deposit#deposit-request",
@@ -6648,6 +7763,67 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_list_confirmation_deposit_journey_redesign_story_redesign-deposit_deposit-received_2": {
+                    "description": "模拟演练中，委托客户按照《定金付款通知》向设计方支付定金，并提供《定金到账凭证》。12月3日11时，设计方核对入账记录，实收10,000元，定金已付清。",
+                    "summary": "journey.redesign/story.redesign-deposit#deposit-received",
+                    "value": {
+                      "_embedded": {
+                        "ev:deposits": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/deposit-confirmations/{depositConfirmationId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "confirmed_at": "2026-12-03T11:00:00+08:00",
+                            "id": "redesign-deposit-received"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/deposit-requests/{depositRequestId}/deposits?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/deposit-requests/{depositRequestId}/deposits?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/deposit-requests/{depositRequestId}/deposits{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/deposit-requests/{depositRequestId}/deposits",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_list_confirmation_deposit_story_redesign-deposit_deposit-received_1": {
                     "description": "模拟演练中，委托客户按照《定金付款通知》向设计方支付定金，并提供《定金到账凭证》。12月3日11时，设计方核对入账记录，实收10,000元，定金已付清。",
                     "summary": "story.redesign-deposit#deposit-received",
@@ -6883,6 +8059,13 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_confirm_confirmation_deposit_journey_redesign_story_redesign-deposit_deposit-received_2": {
+                  "description": "模拟演练中，委托客户按照《定金付款通知》向设计方支付定金，并提供《定金到账凭证》。12月3日11时，设计方核对入账记录，实收10,000元，定金已付清。",
+                  "summary": "journey.redesign/story.redesign-deposit#deposit-received",
+                  "value": {
+                    "received_fen": 1000000
+                  }
+                },
                 "route_confirm_confirmation_deposit_story_redesign-deposit_deposit-received_1": {
                   "description": "模拟演练中，委托客户按照《定金付款通知》向设计方支付定金，并提供《定金到账凭证》。12月3日11时，设计方核对入账记录，实收10,000元，定金已付清。",
                   "summary": "story.redesign-deposit#deposit-received",
@@ -6914,6 +8097,50 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_confirm_confirmation_deposit_journey_redesign_story_redesign-deposit_deposit-received_2": {
+                    "description": "模拟演练中，委托客户按照《定金付款通知》向设计方支付定金，并提供《定金到账凭证》。12月3日11时，设计方核对入账记录，实收10,000元，定金已付清。",
+                    "summary": "journey.redesign/story.redesign-deposit#deposit-received",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/deposit-requests/{depositRequestId}",
+                            "name": "request.deposit",
+                            "templated": true
+                          }
+                        ],
+                        "ev:request-balance": {
+                          "href": "/website-redesigns/{contractId}/balances",
+                          "title": "发起尾款结算单，开启一个有截止时间的履约窗口"
+                        },
+                        "ev:request-design-draft": {
+                          "href": "/website-redesigns/{contractId}/design-drafts",
+                          "title": "发起设计稿交付要求，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/deposit-confirmations/{depositConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "confirmed_at": "2026-12-03T11:00:00+08:00",
+                      "id": "redesign-deposit-received",
+                      "received_fen": 1000000
+                    }
+                  },
                   "route_confirm_confirmation_deposit_story_redesign-deposit_deposit-received_1": {
                     "description": "模拟演练中，委托客户按照《定金付款通知》向设计方支付定金，并提供《定金到账凭证》。12月3日11时，设计方核对入账记录，实收10,000元，定金已付清。",
                     "summary": "story.redesign-deposit#deposit-received",
@@ -7181,6 +8408,46 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_confirmation_design-draft_journey_redesign_story_redesign-draft_draft-delivered_2": {
+                    "description": "12 月 10 日，设计方按《设计稿交付要求》将首页和产品页的首稿交给委托客户。双方在《设计稿送审记录》中把这份稿件记为 V1。",
+                    "summary": "journey.redesign/story.redesign-draft#draft-delivered",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/design-draft-requests/{designDraftRequestId}",
+                            "name": "request.design-draft",
+                            "templated": true
+                          }
+                        ],
+                        "ev:request-major-revision": {
+                          "href": "/website-redesigns/{contractId}/major-revisions",
+                          "title": "发起免费大改要求，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/design-draft-confirmations/{designDraftConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "confirmed_at": "2026-12-10T15:00:00+08:00",
+                      "id": "redesign-draft-delivered",
+                      "version": "V1"
+                    }
+                  },
                   "route_read_confirmation_design-draft_story_redesign-draft_draft-delivered_1": {
                     "description": "12 月 10 日，设计方按《设计稿交付要求》将首页和产品页的首稿交给委托客户。双方在《设计稿送审记录》中把这份稿件记为 V1。",
                     "summary": "story.redesign-draft#draft-delivered",
@@ -7446,6 +8713,53 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_request_design-draft_journey_redesign_story_redesign-draft_draft-request_2": {
+                    "description": "模拟演练中，委托客户凭《定金到账凭证》向设计方发出《设计稿交付要求》。按《官网改版合同》，首页和产品页的首稿最晚应在 12 月 11 日 18 时送审。",
+                    "summary": "journey.redesign/story.redesign-draft#draft-request",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-design-draft": {
+                          "href": "/design-draft-requests/{designDraftRequestId}/design-drafts",
+                          "title": "登记设计稿送审记录"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/design-draft-requests/{designDraftRequestId}/design-drafts",
+                            "name": "confirmation.design-draft",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/design-draft-confirmations/{designDraftConfirmationId}",
+                            "name": "confirmation.design-draft",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/design-draft-requests/{designDraftRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-11T10:00:00Z",
+                      "id": "redesign-draft-request",
+                      "started_at": "2026-12-03T11:30:00+08:00"
+                    }
+                  },
                   "route_read_request_design-draft_story_redesign-draft_draft-request_1": {
                     "description": "模拟演练中，委托客户凭《定金到账凭证》向设计方发出《设计稿交付要求》。按《官网改版合同》，首页和产品页的首稿最晚应在 12 月 11 日 18 时送审。",
                     "summary": "story.redesign-draft#draft-request",
@@ -7670,6 +8984,67 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_list_confirmation_design-draft_journey_redesign_story_redesign-draft_draft-delivered_2": {
+                    "description": "12 月 10 日，设计方按《设计稿交付要求》将首页和产品页的首稿交给委托客户。双方在《设计稿送审记录》中把这份稿件记为 V1。",
+                    "summary": "journey.redesign/story.redesign-draft#draft-delivered",
+                    "value": {
+                      "_embedded": {
+                        "ev:design-drafts": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/design-draft-confirmations/{designDraftConfirmationId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "confirmed_at": "2026-12-10T15:00:00+08:00",
+                            "id": "redesign-draft-delivered"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/design-draft-requests/{designDraftRequestId}/design-drafts?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/design-draft-requests/{designDraftRequestId}/design-drafts?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/design-draft-requests/{designDraftRequestId}/design-drafts{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/design-draft-requests/{designDraftRequestId}/design-drafts",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_list_confirmation_design-draft_story_redesign-draft_draft-delivered_1": {
                     "description": "12 月 10 日，设计方按《设计稿交付要求》将首页和产品页的首稿交给委托客户。双方在《设计稿送审记录》中把这份稿件记为 V1。",
                     "summary": "story.redesign-draft#draft-delivered",
@@ -7905,6 +9280,13 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_confirm_confirmation_design-draft_journey_redesign_story_redesign-draft_draft-delivered_2": {
+                  "description": "12 月 10 日，设计方按《设计稿交付要求》将首页和产品页的首稿交给委托客户。双方在《设计稿送审记录》中把这份稿件记为 V1。",
+                  "summary": "journey.redesign/story.redesign-draft#draft-delivered",
+                  "value": {
+                    "version": "V1"
+                  }
+                },
                 "route_confirm_confirmation_design-draft_story_redesign-draft_draft-delivered_1": {
                   "description": "12 月 10 日，设计方按《设计稿交付要求》将首页和产品页的首稿交给委托客户。双方在《设计稿送审记录》中把这份稿件记为 V1。",
                   "summary": "story.redesign-draft#draft-delivered",
@@ -7936,6 +9318,46 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_confirm_confirmation_design-draft_journey_redesign_story_redesign-draft_draft-delivered_2": {
+                    "description": "12 月 10 日，设计方按《设计稿交付要求》将首页和产品页的首稿交给委托客户。双方在《设计稿送审记录》中把这份稿件记为 V1。",
+                    "summary": "journey.redesign/story.redesign-draft#draft-delivered",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/design-draft-requests/{designDraftRequestId}",
+                            "name": "request.design-draft",
+                            "templated": true
+                          }
+                        ],
+                        "ev:request-major-revision": {
+                          "href": "/website-redesigns/{contractId}/major-revisions",
+                          "title": "发起免费大改要求，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/design-draft-confirmations/{designDraftConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "confirmed_at": "2026-12-10T15:00:00+08:00",
+                      "id": "redesign-draft-delivered",
+                      "version": "V1"
+                    }
+                  },
                   "route_confirm_confirmation_design-draft_story_redesign-draft_draft-delivered_1": {
                     "description": "12 月 10 日，设计方按《设计稿交付要求》将首页和产品页的首稿交给委托客户。双方在《设计稿送审记录》中把这份稿件记为 V1。",
                     "summary": "story.redesign-draft#draft-delivered",
@@ -8199,6 +9621,46 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_confirmation_final-approval_journey_redesign_story_redesign-review_approved_2": {
+                    "description": "委托客户核对《定稿确认请求》中的首页和产品页，确认 V3 可以定稿。12 月 12 日 17 时，客户向设计方出具《客户定稿确认单》。",
+                    "summary": "journey.redesign/story.redesign-review#approved",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/final-approval-requests/{finalApprovalRequestId}",
+                            "name": "request.final-approval",
+                            "templated": true
+                          }
+                        ],
+                        "ev:request-balance": {
+                          "href": "/website-redesigns/{contractId}/balances",
+                          "title": "发起尾款结算单，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/final-approval-confirmations/{finalApprovalConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "approved_version": "V3",
+                      "confirmed_at": "2026-12-12T17:00:00+08:00",
+                      "id": "redesign-approved"
+                    }
+                  },
                   "route_read_confirmation_final-approval_story_redesign-review_approved_1": {
                     "description": "委托客户核对《定稿确认请求》中的首页和产品页，确认 V3 可以定稿。12 月 12 日 17 时，客户向设计方出具《客户定稿确认单》。",
                     "summary": "story.redesign-review#approved",
@@ -8464,6 +9926,55 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_request_final-approval_journey_redesign_story_redesign-review_approval-request_2": {
+                    "description": "设计方依据《修订稿送审记录》向委托客户发出《定稿确认请求》。这次送审的是 V3，请客户在 48 小时内明确答复。",
+                    "summary": "journey.redesign/story.redesign-review#approval-request",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-final-approval": {
+                          "href": "/final-approval-requests/{finalApprovalRequestId}/final-approvals",
+                          "title": "登记客户定稿确认单"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/final-approval-requests/{finalApprovalRequestId}/final-approvals",
+                            "name": "confirmation.final-approval",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/final-approval-confirmations/{finalApprovalConfirmationId}",
+                            "name": "confirmation.final-approval",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/final-approval-requests/{finalApprovalRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-14T02:30:00Z",
+                      "id": "redesign-approval-request",
+                      "review_window": "48h",
+                      "started_at": "2026-12-12T10:30:00+08:00",
+                      "submitted_version": "V3"
+                    }
+                  },
                   "route_read_request_final-approval_story_redesign-review_approval-request_1": {
                     "description": "设计方依据《修订稿送审记录》向委托客户发出《定稿确认请求》。这次送审的是 V3，请客户在 48 小时内明确答复。",
                     "summary": "story.redesign-review#approval-request",
@@ -8690,6 +10201,67 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_list_confirmation_final-approval_journey_redesign_story_redesign-review_approved_2": {
+                    "description": "委托客户核对《定稿确认请求》中的首页和产品页，确认 V3 可以定稿。12 月 12 日 17 时，客户向设计方出具《客户定稿确认单》。",
+                    "summary": "journey.redesign/story.redesign-review#approved",
+                    "value": {
+                      "_embedded": {
+                        "ev:final-approvals": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/final-approval-confirmations/{finalApprovalConfirmationId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "confirmed_at": "2026-12-12T17:00:00+08:00",
+                            "id": "redesign-approved"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/final-approval-requests/{finalApprovalRequestId}/final-approvals?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/final-approval-requests/{finalApprovalRequestId}/final-approvals?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/final-approval-requests/{finalApprovalRequestId}/final-approvals{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/final-approval-requests/{finalApprovalRequestId}/final-approvals",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_list_confirmation_final-approval_story_redesign-review_approved_1": {
                     "description": "委托客户核对《定稿确认请求》中的首页和产品页，确认 V3 可以定稿。12 月 12 日 17 时，客户向设计方出具《客户定稿确认单》。",
                     "summary": "story.redesign-review#approved",
@@ -8925,6 +10497,13 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_confirm_confirmation_final-approval_journey_redesign_story_redesign-review_approved_2": {
+                  "description": "委托客户核对《定稿确认请求》中的首页和产品页，确认 V3 可以定稿。12 月 12 日 17 时，客户向设计方出具《客户定稿确认单》。",
+                  "summary": "journey.redesign/story.redesign-review#approved",
+                  "value": {
+                    "approved_version": "V3"
+                  }
+                },
                 "route_confirm_confirmation_final-approval_story_redesign-review_approved_1": {
                   "description": "委托客户核对《定稿确认请求》中的首页和产品页，确认 V3 可以定稿。12 月 12 日 17 时，客户向设计方出具《客户定稿确认单》。",
                   "summary": "story.redesign-review#approved",
@@ -8956,6 +10535,46 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_confirm_confirmation_final-approval_journey_redesign_story_redesign-review_approved_2": {
+                    "description": "委托客户核对《定稿确认请求》中的首页和产品页，确认 V3 可以定稿。12 月 12 日 17 时，客户向设计方出具《客户定稿确认单》。",
+                    "summary": "journey.redesign/story.redesign-review#approved",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/final-approval-requests/{finalApprovalRequestId}",
+                            "name": "request.final-approval",
+                            "templated": true
+                          }
+                        ],
+                        "ev:request-balance": {
+                          "href": "/website-redesigns/{contractId}/balances",
+                          "title": "发起尾款结算单，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/final-approval-confirmations/{finalApprovalConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "approved_version": "V3",
+                      "confirmed_at": "2026-12-12T17:00:00+08:00",
+                      "id": "redesign-approved"
+                    }
+                  },
                   "route_confirm_confirmation_final-approval_story_redesign-review_approved_1": {
                     "description": "委托客户核对《定稿确认请求》中的首页和产品页，确认 V3 可以定稿。12 月 12 日 17 时，客户向设计方出具《客户定稿确认单》。",
                     "summary": "story.redesign-review#approved",
@@ -9219,6 +10838,86 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_confirmation_major-revision_journey_redesign_story_redesign-review_first-revised_3": {
+                    "description": "设计方按照第一轮《免费大改要求》调整首页，12 月 11 日 14 时提交 V2。委托客户收到这版《修订稿送审记录》。",
+                    "summary": "journey.redesign/story.redesign-review#first-revised",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/major-revision-requests/{majorRevisionRequestId}",
+                            "name": "request.major-revision",
+                            "templated": true
+                          }
+                        ],
+                        "ev:request-final-approval": {
+                          "href": "/website-redesigns/{contractId}/final-approvals",
+                          "title": "发起定稿确认请求，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "confirmed_at": "2026-12-11T14:00:00+08:00",
+                      "id": "redesign-first-revised",
+                      "version": "V2"
+                    }
+                  },
+                  "route_read_confirmation_major-revision_journey_redesign_story_redesign-review_second-revised_4": {
+                    "description": "设计方根据第二轮《免费大改要求》补上规格对比区，向委托客户提交 V3。《修订稿送审记录》载明交付时间为 12 月 12 日 10 时。",
+                    "summary": "journey.redesign/story.redesign-review#second-revised",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/major-revision-requests/{majorRevisionRequestId}",
+                            "name": "request.major-revision",
+                            "templated": true
+                          }
+                        ],
+                        "ev:request-final-approval": {
+                          "href": "/website-redesigns/{contractId}/final-approvals",
+                          "title": "发起定稿确认请求，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "confirmed_at": "2026-12-12T10:00:00+08:00",
+                      "id": "redesign-second-revised",
+                      "version": "V3"
+                    }
+                  },
                   "route_read_confirmation_major-revision_story_redesign-review_first-revised_1": {
                     "description": "设计方按照第一轮《免费大改要求》调整首页，12 月 11 日 14 时提交 V2。委托客户收到这版《修订稿送审记录》。",
                     "summary": "story.redesign-review#first-revised",
@@ -9524,6 +11223,106 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_request_major-revision_journey_redesign_story_redesign-review_first-revision_3": {
+                    "description": "委托客户审阅《设计稿送审记录》中的 V1，要求把首页的产品入口放在更醒目的位置。双方约定第一轮免费大改在 24 小时内完成。",
+                    "summary": "journey.redesign/story.redesign-review#first-revision",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-major-revision": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions",
+                          "title": "登记修订稿送审记录"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions",
+                            "name": "confirmation.major-revision",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+                            "name": "confirmation.major-revision",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-11T08:00:00Z",
+                      "feedback": "突出首页的产品入口",
+                      "id": "redesign-first-revision",
+                      "revision_round": 1,
+                      "revision_window": "24h",
+                      "started_at": "2026-12-10T16:00:00+08:00"
+                    }
+                  },
+                  "route_read_request_major-revision_journey_redesign_story_redesign-review_second-revision_4": {
+                    "description": "委托客户核对 V2 的《修订稿送审记录》，提出在产品页增加规格对比区。双方约定第二轮免费大改也在 24 小时内完成。",
+                    "summary": "journey.redesign/story.redesign-review#second-revision",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-major-revision": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions",
+                          "title": "登记修订稿送审记录"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions",
+                            "name": "confirmation.major-revision",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+                            "name": "confirmation.major-revision",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-12T07:00:00Z",
+                      "feedback": "在产品页增加规格对比区",
+                      "id": "redesign-second-revision",
+                      "revision_round": 2,
+                      "revision_window": "24h",
+                      "started_at": "2026-12-11T15:00:00+08:00"
+                    }
+                  },
                   "route_read_request_major-revision_story_redesign-review_first-revision_1": {
                     "description": "委托客户审阅《设计稿送审记录》中的 V1，要求把首页的产品入口放在更醒目的位置。双方约定第一轮免费大改在 24 小时内完成。",
                     "summary": "story.redesign-review#first-revision",
@@ -9801,6 +11600,128 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_list_confirmation_major-revision_journey_redesign_story_redesign-review_first-revised_3": {
+                    "description": "设计方按照第一轮《免费大改要求》调整首页，12 月 11 日 14 时提交 V2。委托客户收到这版《修订稿送审记录》。",
+                    "summary": "journey.redesign/story.redesign-review#first-revised",
+                    "value": {
+                      "_embedded": {
+                        "ev:major-revisions": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "confirmed_at": "2026-12-11T14:00:00+08:00",
+                            "id": "redesign-first-revised"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
+                  "route_list_confirmation_major-revision_journey_redesign_story_redesign-review_second-revised_4": {
+                    "description": "设计方根据第二轮《免费大改要求》补上规格对比区，向委托客户提交 V3。《修订稿送审记录》载明交付时间为 12 月 12 日 10 时。",
+                    "summary": "journey.redesign/story.redesign-review#second-revised",
+                    "value": {
+                      "_embedded": {
+                        "ev:major-revisions": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "confirmed_at": "2026-12-12T10:00:00+08:00",
+                            "id": "redesign-second-revised"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_list_confirmation_major-revision_story_redesign-review_first-revised_1": {
                     "description": "设计方按照第一轮《免费大改要求》调整首页，12 月 11 日 14 时提交 V2。委托客户收到这版《修订稿送审记录》。",
                     "summary": "story.redesign-review#first-revised",
@@ -10097,6 +12018,20 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_confirm_confirmation_major-revision_journey_redesign_story_redesign-review_first-revised_3": {
+                  "description": "设计方按照第一轮《免费大改要求》调整首页，12 月 11 日 14 时提交 V2。委托客户收到这版《修订稿送审记录》。",
+                  "summary": "journey.redesign/story.redesign-review#first-revised",
+                  "value": {
+                    "version": "V2"
+                  }
+                },
+                "route_confirm_confirmation_major-revision_journey_redesign_story_redesign-review_second-revised_4": {
+                  "description": "设计方根据第二轮《免费大改要求》补上规格对比区，向委托客户提交 V3。《修订稿送审记录》载明交付时间为 12 月 12 日 10 时。",
+                  "summary": "journey.redesign/story.redesign-review#second-revised",
+                  "value": {
+                    "version": "V3"
+                  }
+                },
                 "route_confirm_confirmation_major-revision_story_redesign-review_first-revised_1": {
                   "description": "设计方按照第一轮《免费大改要求》调整首页，12 月 11 日 14 时提交 V2。委托客户收到这版《修订稿送审记录》。",
                   "summary": "story.redesign-review#first-revised",
@@ -10135,6 +12070,86 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_confirm_confirmation_major-revision_journey_redesign_story_redesign-review_first-revised_3": {
+                    "description": "设计方按照第一轮《免费大改要求》调整首页，12 月 11 日 14 时提交 V2。委托客户收到这版《修订稿送审记录》。",
+                    "summary": "journey.redesign/story.redesign-review#first-revised",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/major-revision-requests/{majorRevisionRequestId}",
+                            "name": "request.major-revision",
+                            "templated": true
+                          }
+                        ],
+                        "ev:request-final-approval": {
+                          "href": "/website-redesigns/{contractId}/final-approvals",
+                          "title": "发起定稿确认请求，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "confirmed_at": "2026-12-11T14:00:00+08:00",
+                      "id": "redesign-first-revised",
+                      "version": "V2"
+                    }
+                  },
+                  "route_confirm_confirmation_major-revision_journey_redesign_story_redesign-review_second-revised_4": {
+                    "description": "设计方根据第二轮《免费大改要求》补上规格对比区，向委托客户提交 V3。《修订稿送审记录》载明交付时间为 12 月 12 日 10 时。",
+                    "summary": "journey.redesign/story.redesign-review#second-revised",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/major-revision-requests/{majorRevisionRequestId}",
+                            "name": "request.major-revision",
+                            "templated": true
+                          }
+                        ],
+                        "ev:request-final-approval": {
+                          "href": "/website-redesigns/{contractId}/final-approvals",
+                          "title": "发起定稿确认请求，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "confirmed_at": "2026-12-12T10:00:00+08:00",
+                      "id": "redesign-second-revised",
+                      "version": "V3"
+                    }
+                  },
                   "route_confirm_confirmation_major-revision_story_redesign-review_first-revised_1": {
                     "description": "设计方按照第一轮《免费大改要求》调整首页，12 月 11 日 14 时提交 V2。委托客户收到这版《修订稿送审记录》。",
                     "summary": "story.redesign-review#first-revised",
@@ -10433,6 +12448,65 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_list_rfp_redesign-brief_journey_redesign_story_redesign-quote_brief_2": {
+                    "description": "模拟演练中，12月1日9时，询价客户向报价设计方提交《官网改版需求单》，希望重新设计官网首页和产品页，取得可编辑源文件。客户希望33小时内收到报价和排期，最晚到12月2日18时。",
+                    "summary": "journey.redesign/story.redesign-quote#brief",
+                    "value": {
+                      "_embedded": {
+                        "ev:redesign-briefs": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/redesign-briefs/{briefId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "expired_at": "2026-12-02T10:00:00Z",
+                            "id": "redesign-brief",
+                            "started_at": "2026-12-01T09:00:00+08:00"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/redesign-briefs?offset=0&limit=20"
+                        },
+                        "last": {
+                          "href": "/redesign-briefs?offset=0&limit=20"
+                        },
+                        "search": {
+                          "href": "/redesign-briefs{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/redesign-briefs"
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_list_rfp_redesign-brief_story_redesign-quote_brief_1": {
                     "description": "模拟演练中，12月1日9时，询价客户向报价设计方提交《官网改版需求单》，希望重新设计官网首页和产品页，取得可编辑源文件。客户希望33小时内收到报价和排期，最晚到12月2日18时。",
                     "summary": "story.redesign-quote#brief",
@@ -10657,6 +12731,14 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_open_rfp_redesign-brief_journey_redesign_story_redesign-quote_brief_2": {
+                  "description": "模拟演练中，12月1日9时，询价客户向报价设计方提交《官网改版需求单》，希望重新设计官网首页和产品页，取得可编辑源文件。客户希望33小时内收到报价和排期，最晚到12月2日18时。",
+                  "summary": "journey.redesign/story.redesign-quote#brief",
+                  "value": {
+                    "reply_window": "33h",
+                    "scope": "官网首页和产品页改版设计，交付可编辑源文件"
+                  }
+                },
                 "route_open_rfp_redesign-brief_story_redesign-quote_brief_1": {
                   "description": "模拟演练中，12月1日9时，询价客户向报价设计方提交《官网改版需求单》，希望重新设计官网首页和产品页，取得可编辑源文件。客户希望33小时内收到报价和排期，最晚到12月2日18时。",
                   "summary": "story.redesign-quote#brief",
@@ -10695,6 +12777,45 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_open_rfp_redesign-brief_journey_redesign_story_redesign-quote_brief_2": {
+                    "description": "模拟演练中，12月1日9时，询价客户向报价设计方提交《官网改版需求单》，希望重新设计官网首页和产品页，取得可编辑源文件。客户希望33小时内收到报价和排期，最晚到12月2日18时。",
+                    "summary": "journey.redesign/story.redesign-quote#brief",
+                    "value": {
+                      "_links": {
+                        "collection": {
+                          "href": "/redesign-briefs"
+                        },
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:proposals": {
+                          "href": "/redesign-briefs/{briefId}/redesign-quotes",
+                          "name": "proposal.redesign-quote",
+                          "templated": true
+                        },
+                        "ev:propose-redesign-quote": {
+                          "href": "/redesign-briefs/{briefId}/redesign-quotes",
+                          "title": "提交改版报价与排期单，回应官网改版需求单"
+                        },
+                        "self": {
+                          "href": "/redesign-briefs/{briefId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-02T10:00:00Z",
+                      "id": "redesign-brief",
+                      "reply_window": "33h",
+                      "scope": "官网首页和产品页改版设计，交付可编辑源文件",
+                      "started_at": "2026-12-01T09:00:00+08:00"
+                    }
+                  },
                   "route_open_rfp_redesign-brief_story_redesign-quote_brief_1": {
                     "description": "模拟演练中，12月1日9时，询价客户向报价设计方提交《官网改版需求单》，希望重新设计官网首页和产品页，取得可编辑源文件。客户希望33小时内收到报价和排期，最晚到12月2日18时。",
                     "summary": "story.redesign-quote#brief",
@@ -10922,6 +13043,45 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_rfp_redesign-brief_journey_redesign_story_redesign-quote_brief_2": {
+                    "description": "模拟演练中，12月1日9时，询价客户向报价设计方提交《官网改版需求单》，希望重新设计官网首页和产品页，取得可编辑源文件。客户希望33小时内收到报价和排期，最晚到12月2日18时。",
+                    "summary": "journey.redesign/story.redesign-quote#brief",
+                    "value": {
+                      "_links": {
+                        "collection": {
+                          "href": "/redesign-briefs"
+                        },
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:proposals": {
+                          "href": "/redesign-briefs/{briefId}/redesign-quotes",
+                          "name": "proposal.redesign-quote",
+                          "templated": true
+                        },
+                        "ev:propose-redesign-quote": {
+                          "href": "/redesign-briefs/{briefId}/redesign-quotes",
+                          "title": "提交改版报价与排期单，回应官网改版需求单"
+                        },
+                        "self": {
+                          "href": "/redesign-briefs/{briefId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-02T10:00:00Z",
+                      "id": "redesign-brief",
+                      "reply_window": "33h",
+                      "scope": "官网首页和产品页改版设计，交付可编辑源文件",
+                      "started_at": "2026-12-01T09:00:00+08:00"
+                    }
+                  },
                   "route_read_rfp_redesign-brief_story_redesign-quote_brief_1": {
                     "description": "模拟演练中，12月1日9时，询价客户向报价设计方提交《官网改版需求单》，希望重新设计官网首页和产品页，取得可编辑源文件。客户希望33小时内收到报价和排期，最晚到12月2日18时。",
                     "summary": "story.redesign-quote#brief",
@@ -11138,6 +13298,68 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_list_proposal_redesign-quote_journey_redesign_story_redesign-quote_quote_2": {
+                    "description": "模拟演练中，12月2日10时，报价设计方依据《官网改版需求单》向询价客户发出《改版报价与排期单》。两个页面合计报价20,000元，拟于12月11日18时前交稿，本次报价有效56小时，截止到12月4日18时。",
+                    "summary": "journey.redesign/story.redesign-quote#quote",
+                    "value": {
+                      "_embedded": {
+                        "ev:redesign-quotes": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/redesign-quotes/{redesignQuoteId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "expired_at": "2026-12-04T10:00:00Z",
+                            "id": "redesign-quote",
+                            "started_at": "2026-12-02T10:00:00+08:00"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/redesign-briefs/{briefId}/redesign-quotes?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/redesign-briefs/{briefId}/redesign-quotes?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/redesign-briefs/{briefId}/redesign-quotes{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/redesign-briefs/{briefId}/redesign-quotes",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_list_proposal_redesign-quote_story_redesign-quote_quote_1": {
                     "description": "模拟演练中，12月2日10时，报价设计方依据《官网改版需求单》向询价客户发出《改版报价与排期单》。两个页面合计报价20,000元，拟于12月11日18时前交稿，本次报价有效56小时，截止到12月4日18时。",
                     "summary": "story.redesign-quote#quote",
@@ -11374,6 +13596,15 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_propose_proposal_redesign-quote_journey_redesign_story_redesign-quote_quote_2": {
+                  "description": "模拟演练中，12月2日10时，报价设计方依据《官网改版需求单》向询价客户发出《改版报价与排期单》。两个页面合计报价20,000元，拟于12月11日18时前交稿，本次报价有效56小时，截止到12月4日18时。",
+                  "summary": "journey.redesign/story.redesign-quote#quote",
+                  "value": {
+                    "planned_delivery_at": "2026-12-11T18:00:00+08:00",
+                    "quoted_fen": 2000000,
+                    "valid_for": "56h"
+                  }
+                },
                 "route_propose_proposal_redesign-quote_story_redesign-quote_quote_1": {
                   "description": "模拟演练中，12月2日10时，报价设计方依据《官网改版需求单》向询价客户发出《改版报价与排期单》。两个页面合计报价20,000元，拟于12月11日18时前交稿，本次报价有效56小时，截止到12月4日18时。",
                   "summary": "story.redesign-quote#quote",
@@ -11420,6 +13651,49 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_propose_proposal_redesign-quote_journey_redesign_story_redesign-quote_quote_2": {
+                    "description": "模拟演练中，12月2日10时，报价设计方依据《官网改版需求单》向询价客户发出《改版报价与排期单》。两个页面合计报价20,000元，拟于12月11日18时前交稿，本次报价有效56小时，截止到12月4日18时。",
+                    "summary": "journey.redesign/story.redesign-quote#quote",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contracts": [
+                          {
+                            "href": "/redesign-quotes/{redesignQuoteId}/website-redesigns",
+                            "name": "agreement.website-redesign",
+                            "templated": true
+                          }
+                        ],
+                        "ev:rfp": {
+                          "href": "/redesign-briefs/{briefId}",
+                          "templated": true
+                        },
+                        "ev:sign-website-redesign": {
+                          "href": "/redesign-quotes/{redesignQuoteId}/website-redesigns",
+                          "title": "接受改版报价与排期单并签署官网改版合同"
+                        },
+                        "self": {
+                          "href": "/redesign-quotes/{redesignQuoteId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-04T10:00:00Z",
+                      "id": "redesign-quote",
+                      "planned_delivery_at": "2026-12-11T18:00:00+08:00",
+                      "quoted_fen": 2000000,
+                      "started_at": "2026-12-02T10:00:00+08:00",
+                      "valid_for": "56h"
+                    }
+                  },
                   "route_propose_proposal_redesign-quote_story_redesign-quote_quote_1": {
                     "description": "模拟演练中，12月2日10时，报价设计方依据《官网改版需求单》向询价客户发出《改版报价与排期单》。两个页面合计报价20,000元，拟于12月11日18时前交稿，本次报价有效56小时，截止到12月4日18时。",
                     "summary": "story.redesign-quote#quote",
@@ -11670,6 +13944,49 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_proposal_redesign-quote_journey_redesign_story_redesign-quote_quote_2": {
+                    "description": "模拟演练中，12月2日10时，报价设计方依据《官网改版需求单》向询价客户发出《改版报价与排期单》。两个页面合计报价20,000元，拟于12月11日18时前交稿，本次报价有效56小时，截止到12月4日18时。",
+                    "summary": "journey.redesign/story.redesign-quote#quote",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contracts": [
+                          {
+                            "href": "/redesign-quotes/{redesignQuoteId}/website-redesigns",
+                            "name": "agreement.website-redesign",
+                            "templated": true
+                          }
+                        ],
+                        "ev:rfp": {
+                          "href": "/redesign-briefs/{briefId}",
+                          "templated": true
+                        },
+                        "ev:sign-website-redesign": {
+                          "href": "/redesign-quotes/{redesignQuoteId}/website-redesigns",
+                          "title": "接受改版报价与排期单并签署官网改版合同"
+                        },
+                        "self": {
+                          "href": "/redesign-quotes/{redesignQuoteId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-04T10:00:00Z",
+                      "id": "redesign-quote",
+                      "planned_delivery_at": "2026-12-11T18:00:00+08:00",
+                      "quoted_fen": 2000000,
+                      "started_at": "2026-12-02T10:00:00+08:00",
+                      "valid_for": "56h"
+                    }
+                  },
                   "route_read_proposal_redesign-quote_story_redesign-quote_quote_1": {
                     "description": "模拟演练中，12月2日10时，报价设计方依据《官网改版需求单》向询价客户发出《改版报价与排期单》。两个页面合计报价20,000元，拟于12月11日18时前交稿，本次报价有效56小时，截止到12月4日18时。",
                     "summary": "story.redesign-quote#quote",
@@ -11890,6 +14207,66 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_list-from-proposal_redesign-quote_agreement_website-redesign_journey_redesign_story_redesign-deposit_sign_2": {
+                    "description": "模拟演练中，12月3日9时，询价客户接受《改版报价与排期单》，作为委托客户与设计方签署《官网改版合同》，约定首页和产品页设计及源文件总价20,000元，12月11日18时前交稿。客户先付一半定金，设计方再开工，最多免费大改两轮，客户确认定稿并结清尾款后交源文件。客户中途取消，定金不退，设计方延期交稿则按天扣尾款。",
+                    "summary": "journey.redesign/story.redesign-deposit#sign",
+                    "value": {
+                      "_embedded": {
+                        "ev:website-redesigns": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/website-redesigns/{contractId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "id": "redesign-sign"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/redesign-quotes/{redesignQuoteId}/website-redesigns?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/redesign-quotes/{redesignQuoteId}/website-redesigns?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/redesign-quotes/{redesignQuoteId}/website-redesigns{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/redesign-quotes/{redesignQuoteId}/website-redesigns",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_list-from-proposal_redesign-quote_agreement_website-redesign_story_redesign-deposit_sign_1": {
                     "description": "模拟演练中，12月3日9时，询价客户接受《改版报价与排期单》，作为委托客户与设计方签署《官网改版合同》，约定首页和产品页设计及源文件总价20,000元，12月11日18时前交稿。客户先付一半定金，设计方再开工，最多免费大改两轮，客户确认定稿并结清尾款后交源文件。客户中途取消，定金不退，设计方延期交稿则按天扣尾款。",
                     "summary": "story.redesign-deposit#sign",
@@ -12124,6 +14501,15 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_sign-from-proposal_redesign-quote_agreement_website-redesign_journey_redesign_story_redesign-deposit_sign_2": {
+                  "description": "模拟演练中，12月3日9时，询价客户接受《改版报价与排期单》，作为委托客户与设计方签署《官网改版合同》，约定首页和产品页设计及源文件总价20,000元，12月11日18时前交稿。客户先付一半定金，设计方再开工，最多免费大改两轮，客户确认定稿并结清尾款后交源文件。客户中途取消，定金不退，设计方延期交稿则按天扣尾款。",
+                  "summary": "journey.redesign/story.redesign-deposit#sign",
+                  "value": {
+                    "draft_due_at": "2026-12-11T18:00:00+08:00",
+                    "price_fen": 2000000,
+                    "scope": "官网首页和产品页改版设计，交付可编辑源文件"
+                  }
+                },
                 "route_sign-from-proposal_redesign-quote_agreement_website-redesign_story_redesign-deposit_sign_1": {
                   "description": "模拟演练中，12月3日9时，询价客户接受《改版报价与排期单》，作为委托客户与设计方签署《官网改版合同》，约定首页和产品页设计及源文件总价20,000元，12月11日18时前交稿。客户先付一半定金，设计方再开工，最多免费大改两轮，客户确认定稿并结清尾款后交源文件。客户中途取消，定金不退，设计方延期交稿则按天扣尾款。",
                   "summary": "story.redesign-deposit#sign",
@@ -12170,6 +14556,85 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_sign-from-proposal_redesign-quote_agreement_website-redesign_journey_redesign_story_redesign-deposit_sign_2": {
+                    "description": "模拟演练中，12月3日9时，询价客户接受《改版报价与排期单》，作为委托客户与设计方签署《官网改版合同》，约定首页和产品页设计及源文件总价20,000元，12月11日18时前交稿。客户先付一半定金，设计方再开工，最多免费大改两轮，客户确认定稿并结清尾款后交源文件。客户中途取消，定金不退，设计方延期交稿则按天扣尾款。",
+                    "summary": "journey.redesign/story.redesign-deposit#sign",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:child-balances": {
+                          "href": "/website-redesigns/{contractId}/balances",
+                          "templated": true
+                        },
+                        "ev:child-deposits": {
+                          "href": "/website-redesigns/{contractId}/deposits",
+                          "templated": true
+                        },
+                        "ev:child-design-drafts": {
+                          "href": "/website-redesigns/{contractId}/design-drafts",
+                          "templated": true
+                        },
+                        "ev:child-final-approvals": {
+                          "href": "/website-redesigns/{contractId}/final-approvals",
+                          "templated": true
+                        },
+                        "ev:child-major-revisions": {
+                          "href": "/website-redesigns/{contractId}/major-revisions",
+                          "templated": true
+                        },
+                        "ev:child-source-files": {
+                          "href": "/website-redesigns/{contractId}/source-files",
+                          "templated": true
+                        },
+                        "ev:proposal": {
+                          "href": "/redesign-quotes/{redesignQuoteId}",
+                          "templated": true
+                        },
+                        "ev:request-balance": {
+                          "href": "/website-redesigns/{contractId}/balances",
+                          "title": "发起尾款结算单，开启一个有截止时间的履约窗口"
+                        },
+                        "ev:request-deposit": {
+                          "href": "/website-redesigns/{contractId}/deposits",
+                          "title": "发起定金付款通知，开启一个有截止时间的履约窗口"
+                        },
+                        "ev:request-design-draft": {
+                          "href": "/website-redesigns/{contractId}/design-drafts",
+                          "title": "发起设计稿交付要求，开启一个有截止时间的履约窗口"
+                        },
+                        "ev:request-final-approval": {
+                          "href": "/website-redesigns/{contractId}/final-approvals",
+                          "title": "发起定稿确认请求，开启一个有截止时间的履约窗口"
+                        },
+                        "ev:request-major-revision": {
+                          "href": "/website-redesigns/{contractId}/major-revisions",
+                          "title": "发起免费大改要求，开启一个有截止时间的履约窗口"
+                        },
+                        "ev:request-source-file": {
+                          "href": "/website-redesigns/{contractId}/source-files",
+                          "title": "发起源文件交付要求，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "draft_due_at": "2026-12-11T18:00:00+08:00",
+                      "id": "redesign-sign",
+                      "price_fen": 2000000,
+                      "scope": "官网首页和产品页改版设计，交付可编辑源文件",
+                      "signed_at": "2026-12-03T09:00:00+08:00"
+                    }
+                  },
                   "route_sign-from-proposal_redesign-quote_agreement_website-redesign_story_redesign-deposit_sign_1": {
                     "description": "模拟演练中，12月3日9时，询价客户接受《改版报价与排期单》，作为委托客户与设计方签署《官网改版合同》，约定首页和产品页设计及源文件总价20,000元，12月11日18时前交稿。客户先付一半定金，设计方再开工，最多免费大改两轮，客户确认定稿并结清尾款后交源文件。客户中途取消，定金不退，设计方延期交稿则按天扣尾款。",
                     "summary": "story.redesign-deposit#sign",
@@ -12472,6 +14937,42 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_confirmation_source-file_journey_redesign_story_redesign-files_files-delivered_2": {
+                    "description": "设计方按《源文件交付要求》交付可编辑的首页和产品页设计文件。双方核对《源文件交付记录》，清单包含首页和产品页的 V3 文件各一份。",
+                    "summary": "journey.redesign/story.redesign-files#files-delivered",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/source-file-requests/{sourceFileRequestId}",
+                            "name": "request.source-file",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/source-file-confirmations/{sourceFileConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "confirmed_at": "2026-12-14T09:00:00+08:00",
+                      "file_manifest": "首页-V3.fig、产品页-V3.fig",
+                      "id": "redesign-files-delivered"
+                    }
+                  },
                   "route_read_confirmation_source-file_story_redesign-files_files-delivered_1": {
                     "description": "设计方按《源文件交付要求》交付可编辑的首页和产品页设计文件。双方核对《源文件交付记录》，清单包含首页和产品页的 V3 文件各一份。",
                     "summary": "story.redesign-files#files-delivered",
@@ -12733,6 +15234,54 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_request_source-file_journey_redesign_story_redesign-files_files-request_2": {
+                    "description": "委托客户凭《尾款到账凭证》向设计方发出《源文件交付要求》。双方约定在 24 小时内交付 V3 的首页和产品页源文件。",
+                    "summary": "journey.redesign/story.redesign-files#files-request",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-source-file": {
+                          "href": "/source-file-requests/{sourceFileRequestId}/source-files",
+                          "title": "登记源文件交付记录"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/source-file-requests/{sourceFileRequestId}/source-files",
+                            "name": "confirmation.source-file",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/source-file-confirmations/{sourceFileConfirmationId}",
+                            "name": "confirmation.source-file",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/source-file-requests/{sourceFileRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-14T05:00:00Z",
+                      "handover_window": "24h",
+                      "id": "redesign-files-request",
+                      "started_at": "2026-12-13T13:00:00+08:00"
+                    }
+                  },
                   "route_read_request_source-file_story_redesign-files_files-request_1": {
                     "description": "委托客户凭《尾款到账凭证》向设计方发出《源文件交付要求》。双方约定在 24 小时内交付 V3 的首页和产品页源文件。",
                     "summary": "story.redesign-files#files-request",
@@ -12958,6 +15507,67 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_list_confirmation_source-file_journey_redesign_story_redesign-files_files-delivered_2": {
+                    "description": "设计方按《源文件交付要求》交付可编辑的首页和产品页设计文件。双方核对《源文件交付记录》，清单包含首页和产品页的 V3 文件各一份。",
+                    "summary": "journey.redesign/story.redesign-files#files-delivered",
+                    "value": {
+                      "_embedded": {
+                        "ev:source-files": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/source-file-confirmations/{sourceFileConfirmationId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "confirmed_at": "2026-12-14T09:00:00+08:00",
+                            "id": "redesign-files-delivered"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/source-file-requests/{sourceFileRequestId}/source-files?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/source-file-requests/{sourceFileRequestId}/source-files?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/source-file-requests/{sourceFileRequestId}/source-files{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/source-file-requests/{sourceFileRequestId}/source-files",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_list_confirmation_source-file_story_redesign-files_files-delivered_1": {
                     "description": "设计方按《源文件交付要求》交付可编辑的首页和产品页设计文件。双方核对《源文件交付记录》，清单包含首页和产品页的 V3 文件各一份。",
                     "summary": "story.redesign-files#files-delivered",
@@ -13193,6 +15803,13 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_confirm_confirmation_source-file_journey_redesign_story_redesign-files_files-delivered_2": {
+                  "description": "设计方按《源文件交付要求》交付可编辑的首页和产品页设计文件。双方核对《源文件交付记录》，清单包含首页和产品页的 V3 文件各一份。",
+                  "summary": "journey.redesign/story.redesign-files#files-delivered",
+                  "value": {
+                    "file_manifest": "首页-V3.fig、产品页-V3.fig"
+                  }
+                },
                 "route_confirm_confirmation_source-file_story_redesign-files_files-delivered_1": {
                   "description": "设计方按《源文件交付要求》交付可编辑的首页和产品页设计文件。双方核对《源文件交付记录》，清单包含首页和产品页的 V3 文件各一份。",
                   "summary": "story.redesign-files#files-delivered",
@@ -13224,6 +15841,42 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_confirm_confirmation_source-file_journey_redesign_story_redesign-files_files-delivered_2": {
+                    "description": "设计方按《源文件交付要求》交付可编辑的首页和产品页设计文件。双方核对《源文件交付记录》，清单包含首页和产品页的 V3 文件各一份。",
+                    "summary": "journey.redesign/story.redesign-files#files-delivered",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:request": [
+                          {
+                            "href": "/source-file-requests/{sourceFileRequestId}",
+                            "name": "request.source-file",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/source-file-confirmations/{sourceFileConfirmationId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "confirmed_at": "2026-12-14T09:00:00+08:00",
+                      "file_manifest": "首页-V3.fig、产品页-V3.fig",
+                      "id": "redesign-files-delivered"
+                    }
+                  },
                   "route_confirm_confirmation_source-file_story_redesign-files_files-delivered_1": {
                     "description": "设计方按《源文件交付要求》交付可编辑的首页和产品页设计文件。双方核对《源文件交付记录》，清单包含首页和产品页的 V3 文件各一份。",
                     "summary": "story.redesign-files#files-delivered",
@@ -13467,6 +16120,85 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_read_agreement_website-redesign_journey_redesign_story_redesign-deposit_sign_2": {
+                    "description": "模拟演练中，12月3日9时，询价客户接受《改版报价与排期单》，作为委托客户与设计方签署《官网改版合同》，约定首页和产品页设计及源文件总价20,000元，12月11日18时前交稿。客户先付一半定金，设计方再开工，最多免费大改两轮，客户确认定稿并结清尾款后交源文件。客户中途取消，定金不退，设计方延期交稿则按天扣尾款。",
+                    "summary": "journey.redesign/story.redesign-deposit#sign",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:child-balances": {
+                          "href": "/website-redesigns/{contractId}/balances",
+                          "templated": true
+                        },
+                        "ev:child-deposits": {
+                          "href": "/website-redesigns/{contractId}/deposits",
+                          "templated": true
+                        },
+                        "ev:child-design-drafts": {
+                          "href": "/website-redesigns/{contractId}/design-drafts",
+                          "templated": true
+                        },
+                        "ev:child-final-approvals": {
+                          "href": "/website-redesigns/{contractId}/final-approvals",
+                          "templated": true
+                        },
+                        "ev:child-major-revisions": {
+                          "href": "/website-redesigns/{contractId}/major-revisions",
+                          "templated": true
+                        },
+                        "ev:child-source-files": {
+                          "href": "/website-redesigns/{contractId}/source-files",
+                          "templated": true
+                        },
+                        "ev:proposal": {
+                          "href": "/redesign-quotes/{redesignQuoteId}",
+                          "templated": true
+                        },
+                        "ev:request-balance": {
+                          "href": "/website-redesigns/{contractId}/balances",
+                          "title": "发起尾款结算单，开启一个有截止时间的履约窗口"
+                        },
+                        "ev:request-deposit": {
+                          "href": "/website-redesigns/{contractId}/deposits",
+                          "title": "发起定金付款通知，开启一个有截止时间的履约窗口"
+                        },
+                        "ev:request-design-draft": {
+                          "href": "/website-redesigns/{contractId}/design-drafts",
+                          "title": "发起设计稿交付要求，开启一个有截止时间的履约窗口"
+                        },
+                        "ev:request-final-approval": {
+                          "href": "/website-redesigns/{contractId}/final-approvals",
+                          "title": "发起定稿确认请求，开启一个有截止时间的履约窗口"
+                        },
+                        "ev:request-major-revision": {
+                          "href": "/website-redesigns/{contractId}/major-revisions",
+                          "title": "发起免费大改要求，开启一个有截止时间的履约窗口"
+                        },
+                        "ev:request-source-file": {
+                          "href": "/website-redesigns/{contractId}/source-files",
+                          "title": "发起源文件交付要求，开启一个有截止时间的履约窗口"
+                        },
+                        "self": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "draft_due_at": "2026-12-11T18:00:00+08:00",
+                      "id": "redesign-sign",
+                      "price_fen": 2000000,
+                      "scope": "官网首页和产品页改版设计，交付可编辑源文件",
+                      "signed_at": "2026-12-03T09:00:00+08:00"
+                    }
+                  },
                   "route_read_agreement_website-redesign_story_redesign-deposit_sign_1": {
                     "description": "模拟演练中，12月3日9时，询价客户接受《改版报价与排期单》，作为委托客户与设计方签署《官网改版合同》，约定首页和产品页设计及源文件总价20,000元，12月11日18时前交稿。客户先付一半定金，设计方再开工，最多免费大改两轮，客户确认定稿并结清尾款后交源文件。客户中途取消，定金不退，设计方延期交稿则按天扣尾款。",
                     "summary": "story.redesign-deposit#sign",
@@ -13723,6 +16455,68 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_ledger_request_balance_journey_redesign_story_redesign-balance_balance-request_2": {
+                    "description": "设计方收到《客户定稿确认单》后核对《定金到账凭证》，合同总价 2 万元，已收定金 1 万元。本次首稿按期交付，延期扣减为零，设计方发出《尾款结算单》，请客户在 48 小时内支付余下的 1 万元。",
+                    "summary": "journey.redesign/story.redesign-balance#balance-request",
+                    "value": {
+                      "_embedded": {
+                        "ev:balances": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/balance-requests/{balanceRequestId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "expired_at": "2026-12-15T01:00:00Z",
+                            "id": "redesign-balance-request",
+                            "started_at": "2026-12-13T09:00:00+08:00"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/website-redesigns/{contractId}/balances?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/website-redesigns/{contractId}/balances?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/website-redesigns/{contractId}/balances{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/website-redesigns/{contractId}/balances",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_ledger_request_balance_story_redesign-balance_balance-request_1": {
                     "description": "设计方收到《客户定稿确认单》后核对《定金到账凭证》，合同总价 2 万元，已收定金 1 万元。本次首稿按期交付，延期扣减为零，设计方发出《尾款结算单》，请客户在 48 小时内支付余下的 1 万元。",
                     "summary": "story.redesign-balance#balance-request",
@@ -13959,6 +16753,14 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_request_request_balance_journey_redesign_story_redesign-balance_balance-request_2": {
+                  "description": "设计方收到《客户定稿确认单》后核对《定金到账凭证》，合同总价 2 万元，已收定金 1 万元。本次首稿按期交付，延期扣减为零，设计方发出《尾款结算单》，请客户在 48 小时内支付余下的 1 万元。",
+                  "summary": "journey.redesign/story.redesign-balance#balance-request",
+                  "value": {
+                    "deduction_fen": 0,
+                    "payment_window": "48h"
+                  }
+                },
                 "route_request_request_balance_story_redesign-balance_balance-request_1": {
                   "description": "设计方收到《客户定稿确认单》后核对《定金到账凭证》，合同总价 2 万元，已收定金 1 万元。本次首稿按期交付，延期扣减为零，设计方发出《尾款结算单》，请客户在 48 小时内支付余下的 1 万元。",
                   "summary": "story.redesign-balance#balance-request",
@@ -13997,6 +16799,56 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_request_request_balance_journey_redesign_story_redesign-balance_balance-request_2": {
+                    "description": "设计方收到《客户定稿确认单》后核对《定金到账凭证》，合同总价 2 万元，已收定金 1 万元。本次首稿按期交付，延期扣减为零，设计方发出《尾款结算单》，请客户在 48 小时内支付余下的 1 万元。",
+                    "summary": "journey.redesign/story.redesign-balance#balance-request",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-balance": {
+                          "href": "/balance-requests/{balanceRequestId}/balances",
+                          "title": "登记尾款到账凭证"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/balance-requests/{balanceRequestId}/balances",
+                            "name": "confirmation.balance",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/balance-confirmations/{balanceConfirmationId}",
+                            "name": "confirmation.balance",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/balance-requests/{balanceRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "balance_due_fen": 1000000,
+                      "deduction_fen": 0,
+                      "expired_at": "2026-12-15T01:00:00Z",
+                      "id": "redesign-balance-request",
+                      "payment_window": "48h",
+                      "started_at": "2026-12-13T09:00:00+08:00"
+                    }
+                  },
                   "route_request_request_balance_story_redesign-balance_balance-request_1": {
                     "description": "设计方收到《客户定稿确认单》后核对《定金到账凭证》，合同总价 2 万元，已收定金 1 万元。本次首稿按期交付，延期扣减为零，设计方发出《尾款结算单》，请客户在 48 小时内支付余下的 1 万元。",
                     "summary": "story.redesign-balance#balance-request",
@@ -14273,6 +17125,68 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_ledger_request_deposit_journey_redesign_story_redesign-deposit_deposit-request_2": {
+                    "description": "模拟演练中，12月3日9时30分，设计方依据《官网改版合同》向委托客户发出《定金付款通知》。定金为总价的一半，即10,000元，本次通知给出32小时30分钟的付款时间，截止到12月4日18时。",
+                    "summary": "journey.redesign/story.redesign-deposit#deposit-request",
+                    "value": {
+                      "_embedded": {
+                        "ev:deposits": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/deposit-requests/{depositRequestId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "expired_at": "2026-12-04T10:00:00Z",
+                            "id": "redesign-deposit-request",
+                            "started_at": "2026-12-03T09:30:00+08:00"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/website-redesigns/{contractId}/deposits?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/website-redesigns/{contractId}/deposits?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/website-redesigns/{contractId}/deposits{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/website-redesigns/{contractId}/deposits",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_ledger_request_deposit_story_redesign-deposit_deposit-request_1": {
                     "description": "模拟演练中，12月3日9时30分，设计方依据《官网改版合同》向委托客户发出《定金付款通知》。定金为总价的一半，即10,000元，本次通知给出32小时30分钟的付款时间，截止到12月4日18时。",
                     "summary": "story.redesign-deposit#deposit-request",
@@ -14509,6 +17423,13 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_request_request_deposit_journey_redesign_story_redesign-deposit_deposit-request_2": {
+                  "description": "模拟演练中，12月3日9时30分，设计方依据《官网改版合同》向委托客户发出《定金付款通知》。定金为总价的一半，即10,000元，本次通知给出32小时30分钟的付款时间，截止到12月4日18时。",
+                  "summary": "journey.redesign/story.redesign-deposit#deposit-request",
+                  "value": {
+                    "payment_window": "32h30m"
+                  }
+                },
                 "route_request_request_deposit_story_redesign-deposit_deposit-request_1": {
                   "description": "模拟演练中，12月3日9时30分，设计方依据《官网改版合同》向委托客户发出《定金付款通知》。定金为总价的一半，即10,000元，本次通知给出32小时30分钟的付款时间，截止到12月4日18时。",
                   "summary": "story.redesign-deposit#deposit-request",
@@ -14540,6 +17461,55 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_request_request_deposit_journey_redesign_story_redesign-deposit_deposit-request_2": {
+                    "description": "模拟演练中，12月3日9时30分，设计方依据《官网改版合同》向委托客户发出《定金付款通知》。定金为总价的一半，即10,000元，本次通知给出32小时30分钟的付款时间，截止到12月4日18时。",
+                    "summary": "journey.redesign/story.redesign-deposit#deposit-request",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-deposit": {
+                          "href": "/deposit-requests/{depositRequestId}/deposits",
+                          "title": "登记定金到账凭证"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/deposit-requests/{depositRequestId}/deposits",
+                            "name": "confirmation.deposit",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/deposit-confirmations/{depositConfirmationId}",
+                            "name": "confirmation.deposit",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/deposit-requests/{depositRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "deposit_due_fen": 1000000,
+                      "expired_at": "2026-12-04T10:00:00Z",
+                      "id": "redesign-deposit-request",
+                      "payment_window": "32h30m",
+                      "started_at": "2026-12-03T09:30:00+08:00"
+                    }
+                  },
                   "route_request_request_deposit_story_redesign-deposit_deposit-request_1": {
                     "description": "模拟演练中，12月3日9时30分，设计方依据《官网改版合同》向委托客户发出《定金付款通知》。定金为总价的一半，即10,000元，本次通知给出32小时30分钟的付款时间，截止到12月4日18时。",
                     "summary": "story.redesign-deposit#deposit-request",
@@ -14815,6 +17785,68 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_ledger_request_design-draft_journey_redesign_story_redesign-draft_draft-request_2": {
+                    "description": "模拟演练中，委托客户凭《定金到账凭证》向设计方发出《设计稿交付要求》。按《官网改版合同》，首页和产品页的首稿最晚应在 12 月 11 日 18 时送审。",
+                    "summary": "journey.redesign/story.redesign-draft#draft-request",
+                    "value": {
+                      "_embedded": {
+                        "ev:design-drafts": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/design-draft-requests/{designDraftRequestId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "expired_at": "2026-12-11T10:00:00Z",
+                            "id": "redesign-draft-request",
+                            "started_at": "2026-12-03T11:30:00+08:00"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/website-redesigns/{contractId}/design-drafts?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/website-redesigns/{contractId}/design-drafts?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/website-redesigns/{contractId}/design-drafts{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/website-redesigns/{contractId}/design-drafts",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_ledger_request_design-draft_story_redesign-draft_draft-request_1": {
                     "description": "模拟演练中，委托客户凭《定金到账凭证》向设计方发出《设计稿交付要求》。按《官网改版合同》，首页和产品页的首稿最晚应在 12 月 11 日 18 时送审。",
                     "summary": "story.redesign-draft#draft-request",
@@ -15051,6 +18083,11 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_request_request_design-draft_journey_redesign_story_redesign-draft_draft-request_2": {
+                  "description": "模拟演练中，委托客户凭《定金到账凭证》向设计方发出《设计稿交付要求》。按《官网改版合同》，首页和产品页的首稿最晚应在 12 月 11 日 18 时送审。",
+                  "summary": "journey.redesign/story.redesign-draft#draft-request",
+                  "value": {}
+                },
                 "route_request_request_design-draft_story_redesign-draft_draft-request_1": {
                   "description": "模拟演练中，委托客户凭《定金到账凭证》向设计方发出《设计稿交付要求》。按《官网改版合同》，首页和产品页的首稿最晚应在 12 月 11 日 18 时送审。",
                   "summary": "story.redesign-draft#draft-request",
@@ -15071,6 +18108,53 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_request_request_design-draft_journey_redesign_story_redesign-draft_draft-request_2": {
+                    "description": "模拟演练中，委托客户凭《定金到账凭证》向设计方发出《设计稿交付要求》。按《官网改版合同》，首页和产品页的首稿最晚应在 12 月 11 日 18 时送审。",
+                    "summary": "journey.redesign/story.redesign-draft#draft-request",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-design-draft": {
+                          "href": "/design-draft-requests/{designDraftRequestId}/design-drafts",
+                          "title": "登记设计稿送审记录"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/design-draft-requests/{designDraftRequestId}/design-drafts",
+                            "name": "confirmation.design-draft",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/design-draft-confirmations/{designDraftConfirmationId}",
+                            "name": "confirmation.design-draft",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/design-draft-requests/{designDraftRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-11T10:00:00Z",
+                      "id": "redesign-draft-request",
+                      "started_at": "2026-12-03T11:30:00+08:00"
+                    }
+                  },
                   "route_request_request_design-draft_story_redesign-draft_draft-request_1": {
                     "description": "模拟演练中，委托客户凭《定金到账凭证》向设计方发出《设计稿交付要求》。按《官网改版合同》，首页和产品页的首稿最晚应在 12 月 11 日 18 时送审。",
                     "summary": "story.redesign-draft#draft-request",
@@ -15344,6 +18428,68 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_ledger_request_final-approval_journey_redesign_story_redesign-review_approval-request_2": {
+                    "description": "设计方依据《修订稿送审记录》向委托客户发出《定稿确认请求》。这次送审的是 V3，请客户在 48 小时内明确答复。",
+                    "summary": "journey.redesign/story.redesign-review#approval-request",
+                    "value": {
+                      "_embedded": {
+                        "ev:final-approvals": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/final-approval-requests/{finalApprovalRequestId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "expired_at": "2026-12-14T02:30:00Z",
+                            "id": "redesign-approval-request",
+                            "started_at": "2026-12-12T10:30:00+08:00"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/website-redesigns/{contractId}/final-approvals?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/website-redesigns/{contractId}/final-approvals?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/website-redesigns/{contractId}/final-approvals{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/website-redesigns/{contractId}/final-approvals",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_ledger_request_final-approval_story_redesign-review_approval-request_1": {
                     "description": "设计方依据《修订稿送审记录》向委托客户发出《定稿确认请求》。这次送审的是 V3，请客户在 48 小时内明确答复。",
                     "summary": "story.redesign-review#approval-request",
@@ -15580,6 +18726,14 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_request_request_final-approval_journey_redesign_story_redesign-review_approval-request_2": {
+                  "description": "设计方依据《修订稿送审记录》向委托客户发出《定稿确认请求》。这次送审的是 V3，请客户在 48 小时内明确答复。",
+                  "summary": "journey.redesign/story.redesign-review#approval-request",
+                  "value": {
+                    "review_window": "48h",
+                    "submitted_version": "V3"
+                  }
+                },
                 "route_request_request_final-approval_story_redesign-review_approval-request_1": {
                   "description": "设计方依据《修订稿送审记录》向委托客户发出《定稿确认请求》。这次送审的是 V3，请客户在 48 小时内明确答复。",
                   "summary": "story.redesign-review#approval-request",
@@ -15618,6 +18772,55 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_request_request_final-approval_journey_redesign_story_redesign-review_approval-request_2": {
+                    "description": "设计方依据《修订稿送审记录》向委托客户发出《定稿确认请求》。这次送审的是 V3，请客户在 48 小时内明确答复。",
+                    "summary": "journey.redesign/story.redesign-review#approval-request",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-final-approval": {
+                          "href": "/final-approval-requests/{finalApprovalRequestId}/final-approvals",
+                          "title": "登记客户定稿确认单"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/final-approval-requests/{finalApprovalRequestId}/final-approvals",
+                            "name": "confirmation.final-approval",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/final-approval-confirmations/{finalApprovalConfirmationId}",
+                            "name": "confirmation.final-approval",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/final-approval-requests/{finalApprovalRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-14T02:30:00Z",
+                      "id": "redesign-approval-request",
+                      "review_window": "48h",
+                      "started_at": "2026-12-12T10:30:00+08:00",
+                      "submitted_version": "V3"
+                    }
+                  },
                   "route_request_request_final-approval_story_redesign-review_approval-request_1": {
                     "description": "设计方依据《修订稿送审记录》向委托客户发出《定稿确认请求》。这次送审的是 V3，请客户在 48 小时内明确答复。",
                     "summary": "story.redesign-review#approval-request",
@@ -15893,6 +19096,130 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_ledger_request_major-revision_journey_redesign_story_redesign-review_first-revision_3": {
+                    "description": "委托客户审阅《设计稿送审记录》中的 V1，要求把首页的产品入口放在更醒目的位置。双方约定第一轮免费大改在 24 小时内完成。",
+                    "summary": "journey.redesign/story.redesign-review#first-revision",
+                    "value": {
+                      "_embedded": {
+                        "ev:major-revisions": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/major-revision-requests/{majorRevisionRequestId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "expired_at": "2026-12-11T08:00:00Z",
+                            "id": "redesign-first-revision",
+                            "started_at": "2026-12-10T16:00:00+08:00"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/website-redesigns/{contractId}/major-revisions?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/website-redesigns/{contractId}/major-revisions?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/website-redesigns/{contractId}/major-revisions{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/website-redesigns/{contractId}/major-revisions",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
+                  "route_ledger_request_major-revision_journey_redesign_story_redesign-review_second-revision_4": {
+                    "description": "委托客户核对 V2 的《修订稿送审记录》，提出在产品页增加规格对比区。双方约定第二轮免费大改也在 24 小时内完成。",
+                    "summary": "journey.redesign/story.redesign-review#second-revision",
+                    "value": {
+                      "_embedded": {
+                        "ev:major-revisions": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/major-revision-requests/{majorRevisionRequestId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "expired_at": "2026-12-12T07:00:00Z",
+                            "id": "redesign-second-revision",
+                            "started_at": "2026-12-11T15:00:00+08:00"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/website-redesigns/{contractId}/major-revisions?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/website-redesigns/{contractId}/major-revisions?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/website-redesigns/{contractId}/major-revisions{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/website-redesigns/{contractId}/major-revisions",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_ledger_request_major-revision_story_redesign-review_first-revision_1": {
                     "description": "委托客户审阅《设计稿送审记录》中的 V1，要求把首页的产品入口放在更醒目的位置。双方约定第一轮免费大改在 24 小时内完成。",
                     "summary": "story.redesign-review#first-revision",
@@ -16191,6 +19518,24 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_request_request_major-revision_journey_redesign_story_redesign-review_first-revision_3": {
+                  "description": "委托客户审阅《设计稿送审记录》中的 V1，要求把首页的产品入口放在更醒目的位置。双方约定第一轮免费大改在 24 小时内完成。",
+                  "summary": "journey.redesign/story.redesign-review#first-revision",
+                  "value": {
+                    "feedback": "突出首页的产品入口",
+                    "revision_round": 1,
+                    "revision_window": "24h"
+                  }
+                },
+                "route_request_request_major-revision_journey_redesign_story_redesign-review_second-revision_4": {
+                  "description": "委托客户核对 V2 的《修订稿送审记录》，提出在产品页增加规格对比区。双方约定第二轮免费大改也在 24 小时内完成。",
+                  "summary": "journey.redesign/story.redesign-review#second-revision",
+                  "value": {
+                    "feedback": "在产品页增加规格对比区",
+                    "revision_round": 2,
+                    "revision_window": "24h"
+                  }
+                },
                 "route_request_request_major-revision_story_redesign-review_first-revision_1": {
                   "description": "委托客户审阅《设计稿送审记录》中的 V1，要求把首页的产品入口放在更醒目的位置。双方约定第一轮免费大改在 24 小时内完成。",
                   "summary": "story.redesign-review#first-revision",
@@ -16247,6 +19592,106 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_request_request_major-revision_journey_redesign_story_redesign-review_first-revision_3": {
+                    "description": "委托客户审阅《设计稿送审记录》中的 V1，要求把首页的产品入口放在更醒目的位置。双方约定第一轮免费大改在 24 小时内完成。",
+                    "summary": "journey.redesign/story.redesign-review#first-revision",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-major-revision": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions",
+                          "title": "登记修订稿送审记录"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions",
+                            "name": "confirmation.major-revision",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+                            "name": "confirmation.major-revision",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-11T08:00:00Z",
+                      "feedback": "突出首页的产品入口",
+                      "id": "redesign-first-revision",
+                      "revision_round": 1,
+                      "revision_window": "24h",
+                      "started_at": "2026-12-10T16:00:00+08:00"
+                    }
+                  },
+                  "route_request_request_major-revision_journey_redesign_story_redesign-review_second-revision_4": {
+                    "description": "委托客户核对 V2 的《修订稿送审记录》，提出在产品页增加规格对比区。双方约定第二轮免费大改也在 24 小时内完成。",
+                    "summary": "journey.redesign/story.redesign-review#second-revision",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-major-revision": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions",
+                          "title": "登记修订稿送审记录"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/major-revision-requests/{majorRevisionRequestId}/major-revisions",
+                            "name": "confirmation.major-revision",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/major-revision-confirmations/{majorRevisionConfirmationId}",
+                            "name": "confirmation.major-revision",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/major-revision-requests/{majorRevisionRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-12T07:00:00Z",
+                      "feedback": "在产品页增加规格对比区",
+                      "id": "redesign-second-revision",
+                      "revision_round": 2,
+                      "revision_window": "24h",
+                      "started_at": "2026-12-11T15:00:00+08:00"
+                    }
+                  },
                   "route_request_request_major-revision_story_redesign-review_first-revision_1": {
                     "description": "委托客户审阅《设计稿送审记录》中的 V1，要求把首页的产品入口放在更醒目的位置。双方约定第一轮免费大改在 24 小时内完成。",
                     "summary": "story.redesign-review#first-revision",
@@ -16573,6 +20018,68 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_ledger_request_source-file_journey_redesign_story_redesign-files_files-request_2": {
+                    "description": "委托客户凭《尾款到账凭证》向设计方发出《源文件交付要求》。双方约定在 24 小时内交付 V3 的首页和产品页源文件。",
+                    "summary": "journey.redesign/story.redesign-files#files-request",
+                    "value": {
+                      "_embedded": {
+                        "ev:source-files": [
+                          {
+                            "_links": {
+                              "curies": [
+                                {
+                                  "href": "https://evidence.local/rels/{rel}",
+                                  "name": "ev",
+                                  "templated": true
+                                }
+                              ],
+                              "self": {
+                                "href": "/source-file-requests/{sourceFileRequestId}",
+                                "templated": true
+                              },
+                              "start": {
+                                "href": "/"
+                              }
+                            },
+                            "expired_at": "2026-12-14T05:00:00Z",
+                            "id": "redesign-files-request",
+                            "started_at": "2026-12-13T13:00:00+08:00"
+                          }
+                        ]
+                      },
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "first": {
+                          "href": "/website-redesigns/{contractId}/source-files?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "last": {
+                          "href": "/website-redesigns/{contractId}/source-files?offset=0&limit=20",
+                          "templated": true
+                        },
+                        "search": {
+                          "href": "/website-redesigns/{contractId}/source-files{?offset,limit}",
+                          "templated": true
+                        },
+                        "self": {
+                          "href": "/website-redesigns/{contractId}/source-files",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "limit": 20,
+                      "offset": 0,
+                      "total": 1
+                    }
+                  },
                   "route_ledger_request_source-file_story_redesign-files_files-request_1": {
                     "description": "委托客户凭《尾款到账凭证》向设计方发出《源文件交付要求》。双方约定在 24 小时内交付 V3 的首页和产品页源文件。",
                     "summary": "story.redesign-files#files-request",
@@ -16809,6 +20316,13 @@
           "content": {
             "application/json": {
               "examples": {
+                "route_request_request_source-file_journey_redesign_story_redesign-files_files-request_2": {
+                  "description": "委托客户凭《尾款到账凭证》向设计方发出《源文件交付要求》。双方约定在 24 小时内交付 V3 的首页和产品页源文件。",
+                  "summary": "journey.redesign/story.redesign-files#files-request",
+                  "value": {
+                    "handover_window": "24h"
+                  }
+                },
                 "route_request_request_source-file_story_redesign-files_files-request_1": {
                   "description": "委托客户凭《尾款到账凭证》向设计方发出《源文件交付要求》。双方约定在 24 小时内交付 V3 的首页和产品页源文件。",
                   "summary": "story.redesign-files#files-request",
@@ -16840,6 +20354,54 @@
             "content": {
               "application/hal+json": {
                 "examples": {
+                  "route_request_request_source-file_journey_redesign_story_redesign-files_files-request_2": {
+                    "description": "委托客户凭《尾款到账凭证》向设计方发出《源文件交付要求》。双方约定在 24 小时内交付 V3 的首页和产品页源文件。",
+                    "summary": "journey.redesign/story.redesign-files#files-request",
+                    "value": {
+                      "_links": {
+                        "curies": [
+                          {
+                            "href": "https://evidence.local/rels/{rel}",
+                            "name": "ev",
+                            "templated": true
+                          }
+                        ],
+                        "ev:confirm-source-file": {
+                          "href": "/source-file-requests/{sourceFileRequestId}/source-files",
+                          "title": "登记源文件交付记录"
+                        },
+                        "ev:confirmations": [
+                          {
+                            "href": "/source-file-requests/{sourceFileRequestId}/source-files",
+                            "name": "confirmation.source-file",
+                            "templated": true
+                          }
+                        ],
+                        "ev:contract": {
+                          "href": "/website-redesigns/{contractId}",
+                          "templated": true
+                        },
+                        "ev:result": [
+                          {
+                            "href": "/source-file-confirmations/{sourceFileConfirmationId}",
+                            "name": "confirmation.source-file",
+                            "templated": true
+                          }
+                        ],
+                        "self": {
+                          "href": "/source-file-requests/{sourceFileRequestId}",
+                          "templated": true
+                        },
+                        "start": {
+                          "href": "/"
+                        }
+                      },
+                      "expired_at": "2026-12-14T05:00:00Z",
+                      "handover_window": "24h",
+                      "id": "redesign-files-request",
+                      "started_at": "2026-12-13T13:00:00+08:00"
+                    }
+                  },
                   "route_request_request_source-file_story_redesign-files_files-request_1": {
                     "description": "委托客户凭《尾款到账凭证》向设计方发出《源文件交付要求》。双方约定在 24 小时内交付 V3 的首页和产品页源文件。",
                     "summary": "story.redesign-files#files-request",
