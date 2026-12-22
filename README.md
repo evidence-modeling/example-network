@@ -1,5 +1,15 @@
 # 官网改版设计与源文件交付
 
+在 Evidence 桌面端打开本仓库根目录。已安装 Evidence CLI 时，可以在这里运行 `evidence inspect --workspace .`。
+
+下文的 `pnpm` 命令和参考服务使用 [Evidence 主仓库](https://github.com/evidence-modeling/Evidence) 的工具链。在主仓库根目录运行以下命令，后续命令也从该目录执行。
+
+```sh
+pnpm install
+pnpm examples:fetch network
+pnpm nx build cli
+```
+
 客户委托设计工作室改版官网首页和产品页，合同总价 2 万元。工作室收到一半定金后提交首稿，按客户意见修改两轮。客户确认 V3 定稿并付清尾款后，工作室交付可编辑的源文件。
 
 `journey.redesign` 把询价、签约与定金、首稿、改稿与定稿、尾款、源文件交付六个故事串成 17 步。日期和时限均为演练数据，样例从每次通知发出时开始计时。
